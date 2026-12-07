@@ -1045,7 +1045,7 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
 @media(max-width:560px){.capital-summary-outside{padding:13px;margin-top:14px}.capital-summary-outside .sum-g{grid-template-columns:1fr 1fr;gap:8px}.capital-summary-outside .sum-box{padding:11px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .sum-s{font-size:11px}.capital-summary-outside .tl-box{grid-column:1/-1;padding:12px}}
 </style>
 <!-- Real email verification: a Cloudflare Worker proxy asks Supabase Auth to
-     send the 6-digit code; Cloudflare Turnstile (free) keeps bots out. The
+     send the verification code; Cloudflare Turnstile (free) keeps bots out. The
      Supabase key and Turnstile secret live only as Worker secrets — they
      never appear in this file. Worker URL goes in GATE_CONFIG below. -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
@@ -1065,7 +1065,7 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
     <p style="font-size:11px;margin:8px 0 0">Your email is only used to give you access and share updates about this guide.</p>
     <form id="gateCodeForm" style="display:none;margin-top:14px">
       <label for="gateCode">Verification code</label>
-      <input id="gateCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="Enter 6-digit code" required>
+      <input id="gateCode" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="Enter code" required>
       <button type="submit">Verify and continue</button>
       <button type="button" id="gateResend" style="display:block;background:none;border:0;color:#087a76;font-size:13px;font-weight:600;cursor:pointer;padding:10px 0 0">Resend code</button>
     </form>
@@ -1785,7 +1785,7 @@ buildMarkers();
       currentEmail = email; wrongAttempts = 0;
       track("gate_email_submitted");
       codeForm.style.display = 'block';
-      showInfo("We sent a 6-digit code to <b>" + email.replace(/</g, "&lt;") + "</b>. It expires in 60 minutes — check spam if you don't see it.");
+      showInfo("We sent a code to <b>" + email.replace(/</g, "&lt;") + "</b>. It expires in 60 minutes — check spam if you don't see it.");
       codeInput.focus();
       startResendCooldown();
       resetTurnstile();
@@ -1802,7 +1802,7 @@ buildMarkers();
   codeForm.addEventListener('submit', function(e){
     e.preventDefault();
     var code = codeInput.value.trim();
-    if(!/^\d{6}$/.test(code)){ setError('Enter the 6-digit code from your email.'); return; }
+    if(!/^\d{6,8}$/.test(code)){ setError('Enter the code from your email.'); return; }
     var btn = codeForm.querySelector('button[type="submit"]');
     btn.disabled = true; btn.textContent = "Verifying…";
     callWorker({ action: "verify", email: currentEmail, code: code }).then(function(res){
