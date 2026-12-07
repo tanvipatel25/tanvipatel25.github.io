@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Investing in Dubai property: a tech insider’s guide</title>
+<!-- Google Analytics 4: replace G-XXXXXXXXXX with your Measurement ID from analytics.google.com (Admin > Data Streams). Until then, no analytics are recorded. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-XXXXXXXXXX');
+</script>
+<style>
+:root{--sea:#bfeaf3;--land:#e6f6ef;--bg:#f4fbfa;--hero:#cdf3ec;--tint:#e8f7f4;--card:#fff;--ink:#0e2a2b;--mute:#47696a;--line:#c9e6e1;--acc:#087a76;--acc2:#12874f;--accink:#fff;--good:#12874f;--bad:#c0392b;--warn:#fff4e0;--warnline:#e8c98a;--gold:#8a6a20;--gold-bg:#fdf5e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sea:#10404a;--land:#0f2a26;--bg:#09191a;--hero:#0e3a3a;--tint:#0d2425;--card:#102728;--ink:#e6f6f3;--mute:#8fb8b4;--line:#21494a;--acc:#35d0c7;--acc2:#4fe3a0;--accink:#06201f;--good:#4fe3a0;--bad:#ff8f86;--warn:#2b2418;--warnline:#5a4a28}}
+:root[data-theme="dark"]{--sea:#10404a;--land:#0f2a26;--bg:#09191a;--hero:#0e3a3a;--tint:#0d2425;--card:#102728;--ink:#e6f6f3;--mute:#8fb8b4;--line:#21494a;--acc:#35d0c7;--acc2:#4fe3a0;--accink:#06201f;--good:#4fe3a0;--bad:#ff8f86;--warn:#2b2418;--warnline:#5a4a28}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--hero) 0,var(--bg) 640px) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3,.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section:nth-of-type(even){background:var(--tint)}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em;color:var(--acc)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){h1{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}}
+h2{font-size:clamp(24px,4vw,32px);line-height:1.2;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 14px}
+.eyebrow{font:600 13px/1 -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.lead{font-size:20px;color:var(--mute)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--accink);padding:14px 24px;border-radius:999px;font:600 16px -apple-system,Helvetica,Arial,sans-serif;text-decoration:none}
+.btn:hover{opacity:.9}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc2);border-radius:14px;padding:18px}
+.card p{margin:0;color:var(--mute);font-size:15.5px}
+.tag{display:inline-block;font:600 11px/1 -apple-system,Helvetica,Arial,sans-serif;padding:4px 7px;border-radius:5px;margin-left:6px;vertical-align:middle;border:1px solid var(--line);color:var(--mute)}
+.tag.off{color:var(--good);border-color:var(--good)}
+.note{background:var(--warn);border:1px solid var(--warnline);border-radius:12px;padding:16px 18px;font-size:15.5px;margin:20px 0}
+.note b{font-family:-apple-system,Helvetica,Arial,sans-serif}
+.bars{margin:22px 0}
+.row{display:grid;grid-template-columns:150px 1fr 62px;gap:10px;align-items:center;margin:10px 0;font:14px -apple-system,Helvetica,Arial,sans-serif}
+.track{position:relative;height:22px;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.bar{position:absolute;top:2px;bottom:2px;border-radius:4px}
+.zero{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--mute)}
+.val{text-align:right;font-weight:700}
+.calc{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));margin:18px 0}
+label{display:block;font:600 13px -apple-system,Helvetica,Arial,sans-serif;color:var(--mute);margin-bottom:4px}
+input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:16px -apple-system,Helvetica,Arial,sans-serif}
+.out{display:flex;gap:28px;flex-wrap:wrap;font-family:-apple-system,Helvetica,Arial,sans-serif}
+.out div b{display:block;font-size:34px;letter-spacing:-.02em}
+ul{padding-left:20px;margin:0 0 14px}li{margin:6px 0}
+.cta{text-align:center;padding:64px 0}
+.leg i.r{border-top:6px solid var(--mute);opacity:.6}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font:13px -apple-system,Helvetica,Arial,sans-serif;color:var(--mute);margin:10px 0}
+.leg i{display:inline-block;width:22px;height:0;border-top:3px solid var(--ink);vertical-align:middle;margin-right:6px}
+.leg i.d{border-top:3px dashed var(--acc)}
+.small{font-size:13.5px;color:var(--mute);line-height:1.55}
+a{color:var(--acc)}
+.src li{font-size:13px;color:var(--mute)}
+.radar{border:2px solid var(--acc2);background:linear-gradient(135deg,var(--tint),var(--card));border-radius:16px;padding:20px;margin:0 0 34px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.rq{font-size:20px;line-height:1.4;margin:0 0 14px;font-weight:600}
+.rgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-bottom:14px}
+.rgrid div{font-size:14.5px;line-height:1.5;color:var(--mute)}
+.rgrid b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+.rwarn{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:12px 14px;font-size:14.5px;line-height:1.5;margin:0}
+@media(max-width:560px){.row{grid-template-columns:104px 1fr 54px;font-size:13px}}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.seg button{font:600 15px -apple-system,Helvetica,Arial,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:linear-gradient(135deg,var(--acc),var(--acc2));color:var(--accink);border-color:transparent}
+.lab{font:600 12px -apple-system,Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:14px 0 2px}
+.kpis{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:12px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.kpi b{display:block;font-size:28px;letter-spacing:-.02em;margin:2px 0}
+.kpi span{display:block;font-size:13.5px;color:var(--mute);line-height:1.45}
+.kpi .tag{display:inline-block;margin:4px 0 0}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font:14px/1.45 -apple-system,Helvetica,Arial,sans-serif}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.chart{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:14px}
+@media(max-width:560px){
+ .wrap{padding:0 16px}section{padding:40px 0}.lead{font-size:18px}.kpi b{font-size:24px}.btn{display:block;text-align:center}
+ body{font-size:16px;overflow-x:hidden}
+ #uaemap{height:72vh;height:72dvh;min-height:500px;border-radius:12px}
+ .hdr{height:54px;padding:0 10px}.hdr-title{font-size:13px}.hdr-sub{font-size:8px}.hdr-total{font-size:16px}
+ #uaeMapEl{top:54px;bottom:54px}.tabbar{height:54px}
+ .sheet{max-height:88vh;max-height:88dvh}
+ #listSheet.show,#summarySheet.show{max-height:calc(100% - 108px)}
+ .sg{grid-template-columns:1fr 1fr}.scroll{max-width:100%}
+ .row{grid-template-columns:88px minmax(0,1fr) 48px;gap:6px}
+ #uaemap .pin-amt{font-size:10px;padding:2px 6px}
+ .leaflet-control-scale{display:none}
+}
+/* Responsive layout and prototype access gate */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,canvas,iframe{max-width:100%}
+#accessGate{position:fixed;inset:0;z-index:99999;background:linear-gradient(145deg,#e7f7f2,#f8fbfa);display:flex;align-items:center;justify-content:center;padding:20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#accessGate .gate-card{width:min(100%,420px);background:#fff;border:1px solid #d6e7e2;border-radius:18px;padding:28px;box-shadow:0 18px 60px rgba(14,42,43,.16);color:#163333}
+#accessGate h2{font-size:25px;margin:0 0 8px;color:#087a76}
+#accessGate p{font-size:14px;color:#52706d;margin:0 0 16px}
+#accessGate input{width:100%;padding:13px;border:1px solid #c9e6e1;border-radius:9px;font-size:16px;margin:6px 0 12px}
+#accessGate button{width:100%;border:0;border-radius:999px;background:#087a76;color:#fff;padding:13px;font-weight:700;font-size:15px;cursor:pointer}
+#gateCodeInfo{background:#f1f8f5;border:1px dashed #8bbdb0;padding:10px;border-radius:8px;font-size:13px;margin:10px 0;color:#254b45}
+#gateError{color:#b42318;font-size:13px;min-height:18px;margin:8px 0}
+body.gated>*:not(#accessGate){visibility:hidden}
+/* required styles */
+
+.leaflet-pane,
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-tile-container,
+.leaflet-pane > svg,
+.leaflet-pane > canvas,
+.leaflet-zoom-box,
+.leaflet-image-layer,
+.leaflet-layer {
+	position: absolute;
+	left: 0;
+	top: 0;
+	}
+.leaflet-container {
+	overflow: hidden;
+	}
+.leaflet-tile,
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+	-webkit-user-select: none;
+	   -moz-user-select: none;
+	        user-select: none;
+	  -webkit-user-drag: none;
+	}
+/* Prevents IE11 from highlighting tiles in blue */
+.leaflet-tile::selection {
+	background: transparent;
+}
+/* Safari renders non-retina tile on retina better with this, but Chrome is worse */
+.leaflet-safari .leaflet-tile {
+	image-rendering: -webkit-optimize-contrast;
+	}
+/* hack that prevents hw layers "stretching" when loading new tiles */
+.leaflet-safari .leaflet-tile-container {
+	width: 1600px;
+	height: 1600px;
+	-webkit-transform-origin: 0 0;
+	}
+.leaflet-marker-icon,
+.leaflet-marker-shadow {
+	display: block;
+	}
+/* .leaflet-container svg: reset svg max-width decleration shipped in Joomla! (joomla.org) 3.x */
+/* .leaflet-container img: map is broken in FF if you have max-width: 100% on tiles */
+.leaflet-container .leaflet-overlay-pane svg {
+	max-width: none !important;
+	max-height: none !important;
+	}
+.leaflet-container .leaflet-marker-pane img,
+.leaflet-container .leaflet-shadow-pane img,
+.leaflet-container .leaflet-tile-pane img,
+.leaflet-container img.leaflet-image-layer,
+.leaflet-container .leaflet-tile {
+	max-width: none !important;
+	max-height: none !important;
+	width: auto;
+	padding: 0;
+	}
+
+.leaflet-container img.leaflet-tile {
+	/* See: https://bugs.chromium.org/p/chromium/issues/detail?id=600120 */
+	mix-blend-mode: plus-lighter;
+}
+
+.leaflet-container.leaflet-touch-zoom {
+	-ms-touch-action: pan-x pan-y;
+	touch-action: pan-x pan-y;
+	}
+.leaflet-container.leaflet-touch-drag {
+	-ms-touch-action: pinch-zoom;
+	/* Fallback for FF which doesn't support pinch-zoom */
+	touch-action: none;
+	touch-action: pinch-zoom;
+}
+.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom {
+	-ms-touch-action: none;
+	touch-action: none;
+}
+.leaflet-container {
+	-webkit-tap-highlight-color: transparent;
+}
+.leaflet-container a {
+	-webkit-tap-highlight-color: rgba(51, 181, 229, 0.4);
+}
+.leaflet-tile {
+	filter: inherit;
+	visibility: hidden;
+	}
+.leaflet-tile-loaded {
+	visibility: inherit;
+	}
+.leaflet-zoom-box {
+	width: 0;
+	height: 0;
+	-moz-box-sizing: border-box;
+	     box-sizing: border-box;
+	z-index: 800;
+	}
+/* workaround for https://bugzilla.mozilla.org/show_bug.cgi?id=888319 */
+.leaflet-overlay-pane svg {
+	-moz-user-select: none;
+	}
+
+.leaflet-pane         { z-index: 400; }
+
+.leaflet-tile-pane    { z-index: 200; }
+.leaflet-overlay-pane { z-index: 400; }
+.leaflet-shadow-pane  { z-index: 500; }
+.leaflet-marker-pane  { z-index: 600; }
+.leaflet-tooltip-pane   { z-index: 650; }
+.leaflet-popup-pane   { z-index: 700; }
+
+.leaflet-map-pane canvas { z-index: 100; }
+.leaflet-map-pane svg    { z-index: 200; }
+
+.leaflet-vml-shape {
+	width: 1px;
+	height: 1px;
+	}
+.lvml {
+	behavior: url(#default#VML);
+	display: inline-block;
+	position: absolute;
+	}
+
+
+/* control positioning */
+
+.leaflet-control {
+	position: relative;
+	z-index: 800;
+	pointer-events: visiblePainted; /* IE 9-10 doesn't have auto */
+	pointer-events: auto;
+	}
+.leaflet-top,
+.leaflet-bottom {
+	position: absolute;
+	z-index: 1000;
+	pointer-events: none;
+	}
+.leaflet-top {
+	top: 0;
+	}
+.leaflet-right {
+	right: 0;
+	}
+.leaflet-bottom {
+	bottom: 0;
+	}
+.leaflet-left {
+	left: 0;
+	}
+.leaflet-control {
+	float: left;
+	clear: both;
+	}
+.leaflet-right .leaflet-control {
+	float: right;
+	}
+.leaflet-top .leaflet-control {
+	margin-top: 10px;
+	}
+.leaflet-bottom .leaflet-control {
+	margin-bottom: 10px;
+	}
+.leaflet-left .leaflet-control {
+	margin-left: 10px;
+	}
+.leaflet-right .leaflet-control {
+	margin-right: 10px;
+	}
+
+
+/* zoom and fade animations */
+
+.leaflet-fade-anim .leaflet-popup {
+	opacity: 0;
+	-webkit-transition: opacity 0.2s linear;
+	   -moz-transition: opacity 0.2s linear;
+	        transition: opacity 0.2s linear;
+	}
+.leaflet-fade-anim .leaflet-map-pane .leaflet-popup {
+	opacity: 1;
+	}
+.leaflet-zoom-animated {
+	-webkit-transform-origin: 0 0;
+	    -ms-transform-origin: 0 0;
+	        transform-origin: 0 0;
+	}
+svg.leaflet-zoom-animated {
+	will-change: transform;
+}
+
+.leaflet-zoom-anim .leaflet-zoom-animated {
+	-webkit-transition: -webkit-transform 0.25s cubic-bezier(0,0,0.25,1);
+	   -moz-transition:    -moz-transform 0.25s cubic-bezier(0,0,0.25,1);
+	        transition:         transform 0.25s cubic-bezier(0,0,0.25,1);
+	}
+.leaflet-zoom-anim .leaflet-tile,
+.leaflet-pan-anim .leaflet-tile {
+	-webkit-transition: none;
+	   -moz-transition: none;
+	        transition: none;
+	}
+
+.leaflet-zoom-anim .leaflet-zoom-hide {
+	visibility: hidden;
+	}
+
+
+/* cursors */
+
+.leaflet-interactive {
+	cursor: pointer;
+	}
+.leaflet-grab {
+	cursor: -webkit-grab;
+	cursor:    -moz-grab;
+	cursor:         grab;
+	}
+.leaflet-crosshair,
+.leaflet-crosshair .leaflet-interactive {
+	cursor: crosshair;
+	}
+.leaflet-popup-pane,
+.leaflet-control {
+	cursor: auto;
+	}
+.leaflet-dragging .leaflet-grab,
+.leaflet-dragging .leaflet-grab .leaflet-interactive,
+.leaflet-dragging .leaflet-marker-draggable {
+	cursor: move;
+	cursor: -webkit-grabbing;
+	cursor:    -moz-grabbing;
+	cursor:         grabbing;
+	}
+
+/* marker & overlays interactivity */
+.leaflet-marker-icon,
+.leaflet-marker-shadow,
+.leaflet-image-layer,
+.leaflet-pane > svg path,
+.leaflet-tile-container {
+	pointer-events: none;
+	}
+
+.leaflet-marker-icon.leaflet-interactive,
+.leaflet-image-layer.leaflet-interactive,
+.leaflet-pane > svg path.leaflet-interactive,
+svg.leaflet-image-layer.leaflet-interactive path {
+	pointer-events: visiblePainted; /* IE 9-10 doesn't have auto */
+	pointer-events: auto;
+	}
+
+/* visual tweaks */
+
+.leaflet-container {
+	background: #ddd;
+	outline-offset: 1px;
+	}
+.leaflet-container a {
+	color: #0078A8;
+	}
+.leaflet-zoom-box {
+	border: 2px dotted #38f;
+	background: rgba(255,255,255,0.5);
+	}
+
+
+/* general typography */
+.leaflet-container {
+	font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-size: 0.75rem;
+	line-height: 1.5;
+	}
+
+
+/* general toolbar styles */
+
+.leaflet-bar {
+	box-shadow: 0 1px 5px rgba(0,0,0,0.65);
+	border-radius: 4px;
+	}
+.leaflet-bar a {
+	background-color: #fff;
+	border-bottom: 1px solid #ccc;
+	width: 26px;
+	height: 26px;
+	line-height: 26px;
+	display: block;
+	text-align: center;
+	text-decoration: none;
+	color: black;
+	}
+.leaflet-bar a,
+.leaflet-control-layers-toggle {
+	background-position: 50% 50%;
+	background-repeat: no-repeat;
+	display: block;
+	}
+.leaflet-bar a:hover,
+.leaflet-bar a:focus {
+	background-color: #f4f4f4;
+	}
+.leaflet-bar a:first-child {
+	border-top-left-radius: 4px;
+	border-top-right-radius: 4px;
+	}
+.leaflet-bar a:last-child {
+	border-bottom-left-radius: 4px;
+	border-bottom-right-radius: 4px;
+	border-bottom: none;
+	}
+.leaflet-bar a.leaflet-disabled {
+	cursor: default;
+	background-color: #f4f4f4;
+	color: #bbb;
+	}
+
+.leaflet-touch .leaflet-bar a {
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	}
+.leaflet-touch .leaflet-bar a:first-child {
+	border-top-left-radius: 2px;
+	border-top-right-radius: 2px;
+	}
+.leaflet-touch .leaflet-bar a:last-child {
+	border-bottom-left-radius: 2px;
+	border-bottom-right-radius: 2px;
+	}
+
+/* zoom control */
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+	font: bold 18px 'Lucida Console', Monaco, monospace;
+	text-indent: 1px;
+	}
+
+.leaflet-touch .leaflet-control-zoom-in, .leaflet-touch .leaflet-control-zoom-out  {
+	font-size: 22px;
+	}
+
+
+/* layers control */
+
+.leaflet-control-layers {
+	box-shadow: 0 1px 5px rgba(0,0,0,0.4);
+	background: #fff;
+	border-radius: 5px;
+	}
+.leaflet-control-layers-toggle {
+	background-image: url(images/layers.png);
+	width: 36px;
+	height: 36px;
+	}
+.leaflet-retina .leaflet-control-layers-toggle {
+	background-image: url(images/layers-2x.png);
+	background-size: 26px 26px;
+	}
+.leaflet-touch .leaflet-control-layers-toggle {
+	width: 44px;
+	height: 44px;
+	}
+.leaflet-control-layers .leaflet-control-layers-list,
+.leaflet-control-layers-expanded .leaflet-control-layers-toggle {
+	display: none;
+	}
+.leaflet-control-layers-expanded .leaflet-control-layers-list {
+	display: block;
+	position: relative;
+	}
+.leaflet-control-layers-expanded {
+	padding: 6px 10px 6px 6px;
+	color: #333;
+	background: #fff;
+	}
+.leaflet-control-layers-scrollbar {
+	overflow-y: scroll;
+	overflow-x: hidden;
+	padding-right: 5px;
+	}
+.leaflet-control-layers-selector {
+	margin-top: 2px;
+	position: relative;
+	top: 1px;
+	}
+.leaflet-control-layers label {
+	display: block;
+	font-size: 13px;
+	font-size: 1.08333em;
+	}
+.leaflet-control-layers-separator {
+	height: 0;
+	border-top: 1px solid #ddd;
+	margin: 5px -10px 5px -6px;
+	}
+
+/* Default icon URLs */
+.leaflet-default-icon-path { /* used only in path-guessing heuristic, see L.Icon.Default */
+	background-image: url(images/marker-icon.png);
+	}
+
+
+/* attribution and scale controls */
+
+.leaflet-container .leaflet-control-attribution {
+	background: #fff;
+	background: rgba(255, 255, 255, 0.8);
+	margin: 0;
+	}
+.leaflet-control-attribution,
+.leaflet-control-scale-line {
+	padding: 0 5px;
+	color: #333;
+	line-height: 1.4;
+	}
+.leaflet-control-attribution a {
+	text-decoration: none;
+	}
+.leaflet-control-attribution a:hover,
+.leaflet-control-attribution a:focus {
+	text-decoration: underline;
+	}
+.leaflet-attribution-flag {
+	display: inline !important;
+	vertical-align: baseline !important;
+	width: 1em;
+	height: 0.6669em;
+	}
+.leaflet-left .leaflet-control-scale {
+	margin-left: 5px;
+	}
+.leaflet-bottom .leaflet-control-scale {
+	margin-bottom: 5px;
+	}
+.leaflet-control-scale-line {
+	border: 2px solid #777;
+	border-top: none;
+	line-height: 1.1;
+	padding: 2px 5px 1px;
+	white-space: nowrap;
+	-moz-box-sizing: border-box;
+	     box-sizing: border-box;
+	background: rgba(255, 255, 255, 0.8);
+	text-shadow: 1px 1px #fff;
+	}
+.leaflet-control-scale-line:not(:first-child) {
+	border-top: 2px solid #777;
+	border-bottom: none;
+	margin-top: -2px;
+	}
+.leaflet-control-scale-line:not(:first-child):not(:last-child) {
+	border-bottom: 2px solid #777;
+	}
+
+.leaflet-touch .leaflet-control-attribution,
+.leaflet-touch .leaflet-control-layers,
+.leaflet-touch .leaflet-bar {
+	box-shadow: none;
+	}
+.leaflet-touch .leaflet-control-layers,
+.leaflet-touch .leaflet-bar {
+	border: 2px solid rgba(0,0,0,0.2);
+	background-clip: padding-box;
+	}
+
+
+/* popup */
+
+.leaflet-popup {
+	position: absolute;
+	text-align: center;
+	margin-bottom: 20px;
+	}
+.leaflet-popup-content-wrapper {
+	padding: 1px;
+	text-align: left;
+	border-radius: 12px;
+	}
+.leaflet-popup-content {
+	margin: 13px 24px 13px 20px;
+	line-height: 1.3;
+	font-size: 13px;
+	font-size: 1.08333em;
+	min-height: 1px;
+	}
+.leaflet-popup-content p {
+	margin: 17px 0;
+	margin: 1.3em 0;
+	}
+.leaflet-popup-tip-container {
+	width: 40px;
+	height: 20px;
+	position: absolute;
+	left: 50%;
+	margin-top: -1px;
+	margin-left: -20px;
+	overflow: hidden;
+	pointer-events: none;
+	}
+.leaflet-popup-tip {
+	width: 17px;
+	height: 17px;
+	padding: 1px;
+
+	margin: -10px auto 0;
+	pointer-events: auto;
+
+	-webkit-transform: rotate(45deg);
+	   -moz-transform: rotate(45deg);
+	    -ms-transform: rotate(45deg);
+	        transform: rotate(45deg);
+	}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+	background: white;
+	color: #333;
+	box-shadow: 0 3px 14px rgba(0,0,0,0.4);
+	}
+.leaflet-container a.leaflet-popup-close-button {
+	position: absolute;
+	top: 0;
+	right: 0;
+	border: none;
+	text-align: center;
+	width: 24px;
+	height: 24px;
+	font: 16px/24px Tahoma, Verdana, sans-serif;
+	color: #757575;
+	text-decoration: none;
+	background: transparent;
+	}
+.leaflet-container a.leaflet-popup-close-button:hover,
+.leaflet-container a.leaflet-popup-close-button:focus {
+	color: #585858;
+	}
+.leaflet-popup-scrolled {
+	overflow: auto;
+	}
+
+.leaflet-oldie .leaflet-popup-content-wrapper {
+	-ms-zoom: 1;
+	}
+.leaflet-oldie .leaflet-popup-tip {
+	width: 24px;
+	margin: 0 auto;
+
+	-ms-filter: "progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678, M12=0.70710678, M21=-0.70710678, M22=0.70710678)";
+	filter: progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678, M12=0.70710678, M21=-0.70710678, M22=0.70710678);
+	}
+
+.leaflet-oldie .leaflet-control-zoom,
+.leaflet-oldie .leaflet-control-layers,
+.leaflet-oldie .leaflet-popup-content-wrapper,
+.leaflet-oldie .leaflet-popup-tip {
+	border: 1px solid #999;
+	}
+
+
+/* div icon */
+
+.leaflet-div-icon {
+	background: #fff;
+	border: 1px solid #666;
+	}
+
+
+/* Tooltip */
+/* Base styles for the element that has a tooltip */
+.leaflet-tooltip {
+	position: absolute;
+	padding: 6px;
+	background-color: #fff;
+	border: 1px solid #fff;
+	border-radius: 3px;
+	color: #222;
+	white-space: nowrap;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	pointer-events: none;
+	box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+	}
+.leaflet-tooltip.leaflet-interactive {
+	cursor: pointer;
+	pointer-events: auto;
+	}
+.leaflet-tooltip-top:before,
+.leaflet-tooltip-bottom:before,
+.leaflet-tooltip-left:before,
+.leaflet-tooltip-right:before {
+	position: absolute;
+	pointer-events: none;
+	border: 6px solid transparent;
+	background: transparent;
+	content: "";
+	}
+
+/* Directions */
+
+.leaflet-tooltip-bottom {
+	margin-top: 6px;
+}
+.leaflet-tooltip-top {
+	margin-top: -6px;
+}
+.leaflet-tooltip-bottom:before,
+.leaflet-tooltip-top:before {
+	left: 50%;
+	margin-left: -6px;
+	}
+.leaflet-tooltip-top:before {
+	bottom: 0;
+	margin-bottom: -12px;
+	border-top-color: #fff;
+	}
+.leaflet-tooltip-bottom:before {
+	top: 0;
+	margin-top: -12px;
+	margin-left: -6px;
+	border-bottom-color: #fff;
+	}
+.leaflet-tooltip-left {
+	margin-left: -6px;
+}
+.leaflet-tooltip-right {
+	margin-left: 6px;
+}
+.leaflet-tooltip-left:before,
+.leaflet-tooltip-right:before {
+	top: 50%;
+	margin-top: -6px;
+	}
+.leaflet-tooltip-left:before {
+	right: 0;
+	margin-right: -12px;
+	border-left-color: #fff;
+	}
+.leaflet-tooltip-right:before {
+	left: 0;
+	margin-left: -12px;
+	border-right-color: #fff;
+	}
+
+/* Printing */
+
+@media print {
+	/* Prevent printers from removing background-images of controls. */
+	.leaflet-control {
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+		}
+	}
+
+:where(#uaemap *){margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+#uaemap{
+  --bg:#f7f4ef;
+  --card:#ffffff;
+  --panel:#faf8f4;
+  --border:#e0d8cc;
+  --gold:#8a6a20;
+  --gold2:#c8a84a;
+  --gold-bg:#fdf5e0;
+  --text:#1a1a1a;
+  --dim:#6b7280;
+  --green:#16a34a;
+  --green-bg:#f0fdf4;
+  --amber:#b45309;
+  --red:#dc2626;
+  --shadow:0 2px 16px rgba(0,0,0,0.10);
+  --shadow-lg:0 8px 40px rgba(0,0,0,0.18);
+position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transform:translateZ(0);background:var(--bg);font:16px Jost,sans-serif;color:var(--text);border:1px solid var(--line);border-radius:14px;margin:14px 0;
+
+
+
+/* HEADER */
+.hdr{
+  position:absolute;top:0;left:0;right:0;
+  height:54px;z-index:500;
+  background:rgba(255,255,255,0.97);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 14px;
+  box-shadow:0 1px 6px rgba(0,0,0,0.07);
+}
+.hdr-title{font-family:'Playfair Display',serif;font-size:15px;font-weight:900;color:var(--gold);}
+.hdr-sub{font-size:9px;color:var(--dim);letter-spacing:.08em;text-transform:uppercase;}
+.hdr-total{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;color:var(--gold);text-align:right;line-height:1;}
+.hdr-tlbl{font-size:8px;color:var(--dim);letter-spacing:.07em;text-transform:uppercase;}
+
+/* CHIPS */
+.chips{
+  position:absolute;top:54px;left:0;right:0;
+  height:44px;z-index:500;
+  display:flex;align-items:center;gap:6px;
+  padding:0 12px;
+  background:rgba(255,255,255,0.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+  overflow-x:auto;overflow-y:hidden;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.chips::-webkit-scrollbar{display:none;}
+.chip{
+  flex-shrink:0;padding:5px 11px;border-radius:20px;
+  font-family:'Jost',sans-serif;font-size:10px;font-weight:600;
+  letter-spacing:.05em;text-transform:uppercase;
+  border:1.5px solid var(--border);background:var(--card);
+  color:var(--dim);cursor:pointer;white-space:nowrap;
+  transition:all .18s;
+}
+.chip.on{background:var(--gold);color:#fff;border-color:var(--gold);}
+.csep{width:1px;height:18px;background:var(--border);flex-shrink:0;}
+
+/* MAP — fills exactly between chips and tabbar */
+#uaeMapEl{
+  position:absolute;
+  top:54px;
+  left:0;right:0;
+  bottom:56px;
+  z-index:1;
+  background:#cfe6ee;
+}
+
+/* Leaflet zoom control position */
+.leaflet-control-zoom{margin-bottom:8px!important;margin-right:8px!important;}
+.leaflet-control-zoom a{
+  width:36px!important;height:36px!important;
+  line-height:36px!important;font-size:18px!important;
+  background:white!important;color:var(--gold)!important;
+  border:1px solid var(--border)!important;
+  box-shadow:var(--shadow)!important;
+}
+.leaflet-control-attribution{background:rgba(255,255,255,.88)!important;font-size:10px!important;padding:2px 6px!important;box-shadow:none!important;}
+.leaflet-control-scale-line{background:rgba(255,255,255,.85)!important;border:2px solid #777!important;border-top:0!important;color:#333!important;font-size:10px!important;}
+.pin-amt{margin-top:3px;padding:2px 8px;border-radius:999px;background:#fff;border:2px solid;font:700 11px/1.3 Jost,sans-serif;white-space:nowrap;box-shadow:0 1px 5px rgba(0,0,0,.2)}
+
+/* TABBAR */
+.tabbar{
+  position:absolute;bottom:0;left:0;right:0;
+  height:56px;z-index:500;
+  background:rgba(255,255,255,0.97);
+  backdrop-filter:blur(16px);
+  border-top:1px solid var(--border);
+  display:flex;
+  box-shadow:0 -2px 10px rgba(0,0,0,0.06);
+}
+.tabbtn{
+  flex:1;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:2px;cursor:pointer;
+}
+.tabbtn-icon{font-size:18px;line-height:1;}
+.tabbtn-lbl{font-size:9px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);}
+.tabbtn.on .tabbtn-lbl{color:var(--gold);}
+.tabbtn.on .tabbtn-icon{filter:drop-shadow(0 1px 3px rgba(138,106,32,.4));}
+
+/* SHEET BASE */
+.sheet{
+  position:absolute;left:0;right:0;
+  z-index:600;
+  background:var(--card);
+  border-radius:20px 20px 0 0;
+  border-top:1.5px solid var(--border);
+  box-shadow:var(--shadow-lg);
+  transition:bottom .32s cubic-bezier(.32,.72,0,1);
+  display:flex;flex-direction:column;
+  max-height:82%;
+}
+.sheet.hidden{bottom:-100%!important;}
+#detailSheet{bottom:-100%;}
+#detailSheet.show{bottom:56px;}
+#listSheet{bottom:-100%;}
+#listSheet.show{bottom:56px;max-height:calc(100% - 155px);}
+#summarySheet{bottom:-100%;}
+#summarySheet.show{bottom:56px;max-height:calc(100% - 155px);}
+
+/* SHEET HANDLE + CLOSE */
+.shdl-row{
+  padding:10px 14px 0;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+}
+.shdl{width:36px;height:4px;background:var(--border);border-radius:2px;}
+.sh-x{
+  position:absolute;right:12px;top:6px;
+  width:28px;height:28px;border-radius:50%;
+  background:var(--panel);border:1px solid var(--border);
+  color:var(--dim);font-size:13px;font-weight:700;
+  cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+
+/* DETAIL SHEET */
+.sh-hero{padding:6px 16px 12px;flex-shrink:0;border-bottom:1px solid var(--border);}
+.sh-emoji{font-size:28px;margin-bottom:3px;}
+.sh-name{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:var(--gold);line-height:1.2;}
+.sh-loc{font-size:11px;color:var(--dim);margin-top:3px;}
+.sh-body{overflow-y:auto;padding:12px 16px 24px;flex:1;-webkit-overflow-scrolling:touch;}
+
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:12px;}
+.sg-box{background:var(--panel);border-radius:9px;padding:9px 11px;border:1px solid var(--border);}
+.sg-l{font-size:8px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px;font-weight:600;}
+.sg-v{font-size:14px;font-weight:700;line-height:1.2;}
+
+.pr{margin-bottom:9px;}
+.pr-top{display:flex;justify-content:space-between;font-size:10px;margin-bottom:3px;}
+.pr-lbl{color:var(--dim);text-transform:uppercase;letter-spacing:.05em;font-weight:600;}
+.pr-pct{font-weight:700;}
+.pr-track{height:7px;background:var(--panel);border-radius:4px;overflow:hidden;border:1px solid var(--border);}
+.pr-fill{height:100%;border-radius:3px;}
+
+.dv{height:1px;background:var(--border);margin:10px 0;}
+.slbl{font-size:9px;font-weight:700;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px;}
+.dtxt{font-size:12.5px;color:#374151;line-height:1.68;margin-bottom:8px;}
+.ibox{background:var(--green-bg);border:1px solid #bbf7d0;border-radius:9px;padding:10px 12px;}
+.itxt{font-size:12px;color:#166534;line-height:1.62;}
+.nb-wrap{display:flex;flex-wrap:wrap;gap:5px;}
+.nb-tag{padding:5px 10px;border-radius:20px;background:var(--gold-bg);border:1px solid #e0c870;font-size:10px;color:var(--gold);font-weight:600;}
+
+/* LIST */
+.ls-wrap{padding:8px 14px;flex-shrink:0;border-bottom:1px solid var(--border);}
+.ls-inp{width:100%;padding:9px 14px;border-radius:20px;background:var(--panel);border:1.5px solid var(--border);color:var(--text);font-family:'Jost',sans-serif;font-size:13px;outline:none;}
+.ls-inp:focus{border-color:var(--gold2);}
+.ls-inp::placeholder{color:var(--dim);}
+.litems{overflow-y:auto;flex:1;-webkit-overflow-scrolling:touch;}
+.litem{padding:12px 14px;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:10px;cursor:pointer;transition:background .12s;}
+.litem:active{background:var(--gold-bg);}
+.li-e{font-size:24px;flex-shrink:0;line-height:1.2;}
+.li-b{flex:1;min-width:0;}
+.li-n{font-size:13px;font-weight:600;color:var(--text);line-height:1.3;margin-bottom:2px;}
+.li-r{display:flex;align-items:center;gap:5px;margin-bottom:3px;flex-wrap:wrap;}
+.li-a{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;}
+.li-c{font-size:8px;font-weight:700;padding:2px 7px;border-radius:20px;letter-spacing:.05em;text-transform:uppercase;}
+.li-d{font-size:10px;color:var(--amber);font-weight:600;}
+.li-pg{height:4px;background:var(--panel);border-radius:2px;overflow:hidden;border:1px solid var(--border);margin-top:2px;}
+.li-pgf{height:100%;border-radius:2px;}
+.li-ch{color:var(--dim);font-size:18px;align-self:center;flex-shrink:0;}
+
+/* FIVE-YEAR MARKET COMPARISON */
+.five-year-table-wrap{overflow-x:auto;margin:12px 0 20px;}
+.five-year-table{width:100%;border-collapse:collapse;min-width:680px;}
+.five-year-table th,.five-year-table td{padding:14px 12px;border-bottom:1px solid var(--border);text-align:center;white-space:nowrap;}
+.five-year-table th{color:var(--mute);font-weight:700;}
+.five-year-table th:first-child,.five-year-table td:first-child{text-align:left;}
+.five-year-table td{font-size:15px;}
+.five-year-table strong{font-size:18px;color:#14885b;}
+@media(max-width:600px){.five-year-table th,.five-year-table td{padding:11px 9px;font-size:13px}}
+/* CAPITAL MAP SUMMARY SNAPSHOT */
+.capital-summary-outside{margin:18px 0 10px;padding:20px;border:1px solid #cbded8;border-radius:16px;background:#f0faf7;color:#183b33;box-shadow:0 8px 24px rgba(19,72,57,.07);}
+.capital-summary-heading h3{margin:3px 0 5px;font-family:'Playfair Display',serif;font-size:22px;color:#173e34;}
+.capital-summary-outside .sum-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px;}
+.capital-summary-outside .sum-box{padding:15px;min-width:0;background:#fff;border:1px solid #d5e7e1;border-radius:12px;color:#183b33;}
+.capital-summary-outside .sum-c{font-size:11px;color:#58736b;letter-spacing:.06em;text-transform:uppercase;font-weight:700;}
+.capital-summary-outside .sum-v{font-size:25px;line-height:1.2;font-weight:800;color:#176b4e;margin-top:5px;}
+.capital-summary-outside .sum-s{font-size:12px;line-height:1.45;color:#647a73;margin-top:4px;}
+.capital-summary-outside .sum-b{height:7px;background:#e5efeb;border-radius:10px;overflow:hidden;margin-top:10px;}
+.capital-summary-outside .sum-bf{height:100%;border-radius:10px;}
+.capital-summary-outside .tl-box{grid-column:1/-1;background:#fff;border:1px solid #d5e7e1;border-radius:12px;padding:16px;color:#183b33;}
+.capital-summary-outside .tl-y{font-size:12px;font-weight:800;color:#176b4e;margin:10px 0 4px;}
+.capital-summary-outside .tl-i{font-size:12px;color:#536b64;padding:4px 0;border-bottom:1px solid #edf3f0;}
+@media(max-width:560px){.capital-summary-outside{padding:13px;margin-top:14px}.capital-summary-outside .sum-g{grid-template-columns:1fr 1fr;gap:8px}.capital-summary-outside .sum-box{padding:11px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .sum-s{font-size:11px}.capital-summary-outside .tl-box{grid-column:1/-1;padding:12px}}
+
+/* SUMMARY */
+.capital-summary-outside{margin:18px 0 10px;padding:18px;border:1px solid var(--border);border-radius:16px;background:var(--panel);}
+.capital-summary-heading h3{margin:3px 0 5px;font-family:'Playfair Display',serif;font-size:21px;color:var(--ink);}
+.capital-summary-outside .sum-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px;}
+.capital-summary-outside .sum-box{padding:14px;min-width:0;}
+.capital-summary-outside .sum-c{font-size:11px;}
+.capital-summary-outside .sum-v{font-size:24px;}
+.capital-summary-outside .sum-s{font-size:12px;line-height:1.45;}
+.capital-summary-outside .tl-box{grid-column:1/-1;}
+@media(max-width:560px){.capital-summary-outside{padding:13px;margin-top:14px}.capital-summary-outside .sum-g{grid-template-columns:1fr 1fr;gap:7px}.capital-summary-outside .sum-box{padding:10px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .tl-box{grid-column:1/-1}}
+/* Final overrides for the visible capital snapshot */
+.capital-summary-outside{padding:20px;border:1px solid #cbded8;background:#f0faf7;color:#183b33;box-shadow:0 8px 24px rgba(19,72,57,.07)}
+.capital-summary-outside .sum-box{padding:15px;background:#fff;border:1px solid #d5e7e1;border-radius:12px;color:#183b33}
+.capital-summary-outside .sum-c{font-size:11px;color:#58736b;letter-spacing:.06em}
+.capital-summary-outside .sum-v{font-size:25px;color:#176b4e;margin-top:5px}
+.capital-summary-outside .sum-s{font-size:12px;line-height:1.45;color:#647a73;margin-top:4px}
+.capital-summary-outside .tl-box{padding:16px;background:#fff;border:1px solid #d5e7e1;border-radius:12px;color:#183b33}
+.capital-summary-outside .tl-y{font-size:12px;font-weight:800;color:#176b4e}
+.capital-summary-outside .tl-i{font-size:12px;color:#536b64;padding:4px 0;border-bottom:1px solid #edf3f0}
+@media(max-width:560px){.capital-summary-outside{padding:13px}.capital-summary-outside .sum-box{padding:11px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .sum-s{font-size:11px}.capital-summary-outside .tl-box{padding:12px}}
+
+.sum-scroll{overflow-y:auto;flex:1;-webkit-overflow-scrolling:touch;padding:12px;}
+.sum-g{display:grid;grid-template-columns:1fr 1fr;gap:7px;}
+.sum-box{background:var(--panel);border-radius:9px;padding:11px;border:1px solid var(--border);}
+.sum-c{font-size:9px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;margin-bottom:2px;font-weight:600;}
+.sum-v{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;}
+.sum-s{font-size:10px;color:var(--dim);margin-top:1px;}
+.sum-b{height:5px;background:var(--border);border-radius:3px;overflow:hidden;margin-top:7px;}
+.sum-bf{height:100%;border-radius:3px;}
+.tl-box{background:var(--panel);border-radius:9px;padding:11px;border:1px solid var(--border);grid-column:span 2;}
+.tl-y{font-size:11px;font-weight:700;color:var(--gold);margin:8px 0 2px;}
+.tl-y:first-child{margin-top:0;}
+.tl-i{font-size:11px;color:var(--dim);padding:2px 0;display:flex;justify-content:space-between;gap:6px;}
+.tl-a{font-weight:700;white-space:nowrap;}
+
+/* Custom marker */
+.pin-wrap{display:flex;flex-direction:column;align-items:center;cursor:pointer;}
+.pin-circle{
+  border-radius:50%;background:white;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 2px 8px rgba(0,0,0,0.22);
+  border:2.5px solid;
+  transition:transform .15s;
+}
+.pin-circle:active{transform:scale(1.18);}
+}
+#uaemap .leaflet-container{background:#cfe6ee;font-family:Jost,sans-serif}
+
+/* "Where the capital is going" — the same summary cards as the map's summary
+   popup, as a static section below the map. The popup's own styles live
+   nested inside #uaemap, so they never reach this section; this is the same
+   look, sized up for the page. */
+.capital-summary-outside{margin:18px 0 10px;padding:20px;border:1px solid #cbded8;border-radius:16px;background:#f0faf7;color:#183b33;box-shadow:0 8px 24px rgba(19,72,57,.07)}
+.capital-summary-outside .sum-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.capital-summary-outside .sum-box{padding:15px;min-width:0;background:#fff;border:1px solid #d5e7e1;border-radius:12px;color:#183b33}
+.capital-summary-outside .sum-c{font-size:11px;color:#58736b;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.capital-summary-outside .sum-v{font-size:25px;line-height:1.2;font-weight:800;color:#176b4e;margin-top:5px}
+.capital-summary-outside .sum-s{font-size:12px;line-height:1.45;color:#647a73;margin-top:4px}
+.capital-summary-outside .sum-b{height:7px;background:#e5efeb;border-radius:10px;overflow:hidden;margin-top:10px}
+.capital-summary-outside .sum-bf{height:100%;border-radius:10px}
+.capital-summary-outside .tl-box{grid-column:1/-1;background:#fff;border:1px solid #d5e7e1;border-radius:12px;padding:16px;color:#183b33}
+.capital-summary-outside .tl-y{font-size:12px;font-weight:800;color:#176b4e;margin:10px 0 4px}
+.capital-summary-outside .tl-i{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#536b64;padding:4px 0;border-bottom:1px solid #edf3f0}
+.capital-summary-outside .tl-a{font-weight:700;white-space:nowrap}
+@media(max-width:560px){.capital-summary-outside{padding:13px;margin-top:14px}.capital-summary-outside .sum-g{grid-template-columns:1fr 1fr;gap:8px}.capital-summary-outside .sum-box{padding:11px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .sum-s{font-size:11px}.capital-summary-outside .tl-box{grid-column:1/-1;padding:12px}}
+</style>
+<!-- Real email verification: Supabase Auth (free) sends the 6-digit code;
+     Cloudflare Turnstile (free) keeps bots out. Keys go in GATE_CONFIG at the
+     bottom of this file. -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body class="gated">
+<div id="accessGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="gate-card">
+    <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#087a76;font-weight:700;margin-bottom:10px">Private access</div>
+    <h2 id="gateTitle">Access the property research</h2>
+    <p>Enter your email address to request a one-time verification code.</p>
+    <form id="gateEmailForm">
+      <label for="gateEmail">Email address</label>
+      <input id="gateEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+      <div id="turnstile-widget" style="margin:6px 0 12px"></div>
+      <button type="submit">Send verification code</button>
+    </form>
+    <p style="font-size:11px;margin:8px 0 0">Your email is only used to give you access and share updates about this guide.</p>
+    <form id="gateCodeForm" style="display:none;margin-top:14px">
+      <label for="gateCode">Verification code</label>
+      <input id="gateCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="Enter 6-digit code" required>
+      <button type="submit">Verify and continue</button>
+      <button type="button" id="gateResend" style="display:block;background:none;border:0;color:#087a76;font-size:13px;font-weight:600;cursor:pointer;padding:10px 0 0">Resend code</button>
+    </form>
+    <div id="gateCodeInfo" style="display:none"></div>
+    <div id="gateError" aria-live="polite"></div>
+    <p style="font-size:11px;margin:10px 0 0">Protected by Cloudflare Turnstile. Codes expire after 60 minutes; if yours doesn&rsquo;t arrive, check spam or resend it.</p>
+  </div>
+</div>
+
+<header class="wrap" style="padding-top:44px;padding-bottom:56px">
+  <div class="radar">
+    <div class="eyebrow" style="margin-bottom:8px">Why Dubai 🇦🇪 is on my radar</div>
+    <p class="rq">Tired of US visa uncertainty? Worried about what happens if you ever have to leave without a good education and lifestyle secured for your family? Put Dubai on your radar.</p>
+    <div class="rgrid">
+      <div><b>An AI hub in the making</b>The UAE is building a 5-gigawatt UAE–US AI campus in Abu Dhabi, billed as the largest outside the US, and training AI talent through <a href="https://www.wam.ae/en/article/c0bot8j-uae-government-announces-strategic-knowledge">MBZUAI</a>. See the <a href="https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/">Stargate UAE announcement</a>.</div>
+      <div><b>Schools with public ratings</b>Dubai’s regulator, KHDA, inspects private schools. In its latest full cycle, 81% of students attended schools rated Good or better, and 23 of 209 inspected schools were Outstanding (<a href="https://gulfnews.com/living-in-uae/education/dubais-23-outstanding-private-schools-rated-by-khda-1.500227394">Gulf News</a>). Fees vary widely.</div>
+      <div><b>A residency path</b>Property worth AED 2M+ (about $545k) can qualify for a 10-year Golden Visa. <a href="#ease">How it works</a>.</div>
+    </div>
+    <p class="rwarn"><b>Know before you go:</b> 2026 has been a hard year in the Gulf. A regional war began on 28 February, the US State Department’s <a href="https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html">advisory for the UAE</a> was Level 3, “Reconsider travel”, at its September update, and <a href="https://www.internazionale.it/ultime-notizie-reuters/2026/09/11/exclusive-uae-revises-ai-data-center-plan-after-iranian-attacks-sources-say">Reuters reports</a> the AI campus plans are being revised for security. Check the current advisory and weigh this carefully before planning a move.</p>
+  </div>
+  <div class="eyebrow">A note for my friends in tech</div>
+  <h1>I spent a year learning how Dubai real estate works. Here’s what I found.</h1>
+  <p class="lead">I’ve spent almost a year researching this and talked to 350+ agents in Dubai. I’m not selling anything here. I just want to share my story and what I learned, because real estate felt like a black box to me too, and I’d love for more of us to understand it and lift each other up.</p>
+<p><a class="btn" href="https://calendar.app.google/npiEXhbNDSDKhb6P8" target="_blank" rel="noopener">Book a coffee chat</a></p>
+  <p class="small">Just one friend’s perspective, not investment, legal or tax advice.</p>
+</header>
+
+<section id="why"><div class="wrap">
+  <div class="eyebrow">1 · Why Dubai</div>
+  <h2>Why I looked at Dubai in the first place</h2>
+<p>Many of us in tech have our employment and visa tied to one employer, and our real estate investment tied to one home market with humble appreciation and not a rental yield that would make you jump into being a landlord. Stocks and crypto are great investments, but when it comes to real estate, I was not convinced by the US real estate market and tenant laws in the US. I wanted to understand what owning property somewhere else could look like, and I kept finding myself coming back to Dubai. Here’s the short version of why.</p>
+  <div class="grid sans">
+    <div class="card"><h3>Foreigner-friendly processes and market</h3><p>Foreigners can own freehold property outright in designated zones, with every sale registered through the <a href="https://dubailand.gov.ae/">Dubai Land Department</a> at a published 4% fee (<a href="https://emart.dubailand.gov.ae/TermsOfUse.aspx">DLD terms</a>). The dirham is pegged to the dollar. <a href="#ease">More below</a>.</p></div>
+    <div class="card"><h3>Freedom, not tied to an employer</h3><p>A clear path to a 10-year Golden Visa through property worth AED 2M or more (about $545k). It rests on your investment, not on a job. Check more details <a href="#ease">here</a>.</p></div>
+    <div class="card"><h3>A global crossroads</h3><p>Dubai International was the world’s #1 airport for international passengers in 2025 (95.2M, per <a href="https://aci.aero/resources/busiest-airports-in-the-world/">ACI</a>) and #2 overall. Jebel Ali is a top-10 container port globally, about 15.5M TEU in 2025 and the first Arab port to make the top 10 (<a href="https://www.arabianbusiness.com/business/transport/jebel-ali-first-arab-port-top-10">Arabian Business</a>). A much bigger airport is being built.</p></div>
+    <div class="card"><h3>Appreciation and rental yield worth a look</h3><p>Official Dubai Land Department data: over 15 years to 2025, apartments are up about 78% and villas roughly tripled, with yields around 5–6% on one data provider’s numbers. <a href="#roi">Explore the real data</a>.</p></div>
+  </div>
+  <h3>Betting on a place with a plan</h3>
+<p>Real estate is, in the end, a bet on a place. Dubai’s leadership publishes long-range plans (the <a href="https://www.dubai2040.ae/">Dubai 2040 Urban Master Plan</a>, which names Expo City as one of its two new urban centres, plus a Dubai Real Estate Sector Strategy to 2033) and has a record of delivering large projects: the Dubai Metro opened in 2009, and Expo 2020 was hosted in 2021–22. The next one is the new Al Maktoum International Airport, which the government has approved as the eventual replacement for Dubai International. Phase 1 is <a href="https://mediaoffice.ae/en/news/2026/june/15-06/hamdan-bin-mohammed-approves-al-maktoum-airport">scheduled to open in 2032</a>, with Dubai Airports reporting in 2026 that construction has not slowed despite the regional conflict.</p>
+  <p>You can read the plan itself in the <a href="https://www.dm.gov.ae/wp-content/uploads/2022/11/Dubai-2040-structure-plan-executive-summary-compressed.pdf">Dubai Municipality executive summary (PDF)</a> or on the <a href="https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/transport-and-infrastructure/dubai-2040-urban-master-plan">UAE government portal</a>.</p>
+  <p>Fair counterpoint: Dubai’s market has also had severe downcycles, notably after 2008, and ambitious plans can slip. A strong delivery record lowers risk; it doesn’t remove it.</p>
+</div></section>
+
+<section id="appreciation"><div class="wrap">
+  <div class="eyebrow">2 · Appreciation, honestly</div>
+  <h2>Dubai vs. the US, Canada and India</h2>
+  <p>Five-year change in residential real-estate prices, from the end of 2020 to the end of 2025. Each market uses its own index, so this is a directional comparison rather than a perfectly like-for-like measure.</p>
+  <div class="bars" id="bars" role="img" aria-label="Five-year nominal home price changes: Dubai plus 92 percent, United States plus 47 percent, Canada plus 18 percent, India plus 23 percent.">
+    <div class="row"><div>Dubai</div><div class="track"><div class="zero" style="left:0%"></div><div class="bar" style="left:0%;width:92%;background:var(--good)"></div></div><div class="val" style="color:var(--good)">+92%</div></div>
+    <div class="row"><div>US</div><div class="track"><div class="zero" style="left:0%"></div><div class="bar" style="left:0%;width:47%;background:var(--good)"></div></div><div class="val" style="color:var(--good)">+47%</div></div>
+    <div class="row"><div>Canada</div><div class="track"><div class="zero" style="left:0%"></div><div class="bar" style="left:0%;width:18%;background:var(--good)"></div></div><div class="val" style="color:var(--good)">+18%</div></div>
+    <div class="row"><div>India</div><div class="track"><div class="zero" style="left:0%"></div><div class="bar" style="left:0%;width:23%;background:var(--good)"></div></div><div class="val" style="color:var(--good)">+23%</div></div>
+    <div class="small" style="margin-top:6px">Change in real-estate prices, end of 2020 to end of 2025 (five full years), %, nominal. Each market uses its own national index, so methods differ; sources in footer.</div>
+  </div>
+  <h3>Dubai, year by year</h3>
+  <div class="five-year-table-wrap"><table class="five-year-table"><thead><tr><th>Market / measure</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2020 to 2025</th></tr></thead><tbody><tr><td>Dubai, change in median resale price</td><td>+22%</td><td>+20%</td><td>+8%</td><td>+9%</td><td>+11%</td><td><strong>+92%</strong></td></tr></tbody></table></div>
+  <p><b>Keep this in perspective.</b> The last five years were the best five-year run in Dubai’s recorded history. Across every five-year window since 2012, Dubai apartment prices grew a median of about 4.9% a year; the best window, 2020 to 2025, delivered about 9.4% a year, and the weakest, 2015 to 2020, delivered about 0.1% a year (Park Properties’ analysis of DLD data). Planning on the 2020–2025 pace repeating is the optimistic case, not the base case.</p>
+  <div class="note"><b>What this means for a new buyer.</b> A regional conflict that began on 28 February 2026 hit buyer confidence, and Dubai prices have corrected since: ValuStrat, an independent commercial valuer, put the cumulative drop at about 10% by June, and Dubai sales volumes fell sharply in Q2. By November 2026 the YallaValue resale index was 1.5% below a year earlier, the first annual fall after five years of gains. Some investors see a reset entry point; others will wait for evidence of a floor. Both are reasonable. Anyone telling you Dubai only goes up is selling something.</div>
+  <div class="note"><b>How to read this.</b> These are nominal price changes, not total investment returns. They exclude rental income, transaction and ownership costs, financing and taxes. The annual breakdown shown is for Dubai; the other three markets are shown as five-year cumulative changes only. Index methods and coverage differ, so treat this as market context, not a forecast.</div>
+  <p class="small">Why this still interests me: long-term drivers may support demand, but a five-year index rise does not mean every area or property performed similarly. Entry price, supply, service charges, rentability and resale liquidity still matter.</p>
+</div></section>
+
+<section id="ease"><div class="wrap">
+  <div class="eyebrow">3 · Ease of working</div>
+  <h2>Things just work</h2>
+  <p>Coming from Bay Area permitting and paperwork, the buying process in Dubai felt almost suspiciously smooth.</p>
+  <div class="grid sans">
+    <div class="card"><h3>One government registry</h3><p>The Dubai Land Department registers every transaction and issues the title deed. Off-plan purchases are registered through its Oqood system.</p></div>
+    <div class="card"><h3>I bought without flying in</h3><p>I never visited before buying. Ask your agent and a lawyer exactly how remote signing and ID checks work for the project you pick. The DLD also publishes a list of <a href="https://dubailand.gov.ae/en/eservices/approved-real-estate-developers/#/">approved developers</a>.</p></div>
+    <div class="card"><h3>A clear registration fee</h3><p>The sale registration fee is 4% of the price. The DLD’s terms put half on the seller, but who pays can vary by deal, so confirm it in your contract. <a href="https://www.mediaoffice.ae/en/news/2021/may/31-05/dld-calls-on-developers">Dubai Media Office</a>.</p></div>
+    <div class="card"><h3>A USD-pegged currency</h3><p>The dirham is pegged to the dollar, which removes most FX noise for a US-based investor. A peg is a policy, not a law of nature.</p></div>
+  </div>
+  <h3>Residency through property</h3>
+  <p>The UAE’s <a href="https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa">Golden Visa</a> for real estate investors gives a 10-year renewable residence. The <a href="https://uaelegislation.gov.ae/en/legislations/1601/regulations/836/download">Cabinet resolution</a> sets the threshold at one or more properties worth at least AED 2 million in total (about $545k), and the <a href="https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor">DLD’s Golden Visa service</a> handles Dubai applications. Details such as mortgaged or off-plan property and required documents differ across official pages and change over time, so confirm current rules with the DLD or an immigration lawyer. A $200–300k purchase on its own is well below the threshold.</p>
+</div></section>
+
+<section id="roi"><div class="wrap">
+  <div class="eyebrow">4 · The data</div>
+  <h2>What Dubai has actually delivered</h2>
+  <p>Instead of a calculator, here is the record. Pick a home type and how far back to look; prices are measured to the end of 2025 and yields to the latest data I could find.</p>
+  <div class="lab">Home type</div><div class="seg" id="sType"></div>
+  <div class="lab">Look back</div><div class="seg" id="sHz"></div>
+  <div class="kpis" id="kpis"></div>
+  <svg id="chart" class="chart" viewBox="0 0 600 290" role="img" aria-label="Chart of Dubai average prices over time for the selected home type"></svg>
+  <p class="small" id="cnote"></p>
+  <h3>Rental yield</h3>
+  <div class="kpis" id="yk"></div>
+  <div class="note"><b>Yield sources disagree.</b> Dubai publishes no official residential yield, so every figure is a modelled estimate, and they range from about 3% to 6.5% depending on method. I underwrite deals one at a time and use the cautious end.</div>
+  <div class="scroll"><table>
+    <tr><th>Source</th><th>Apartments</th><th>Villas</th><th>What it is</th></tr>
+    <tr><td><a href="https://reidin.com/wp-content/uploads/2025/07/Dubai-Residential-The-Rentennial-Examining-the-Rental-Market-Since-2015.pdf">REIDIN</a>, May 2025 <span class="tag">Commercial</span></td><td>6.4%</td><td>4.8%</td><td>Data provider’s citywide series, labelled “net”</td></tr>
+    <tr><td><a href="https://www.dubairealestatedata.com/yields">dubairealestatedata.com</a>, Nov 2026 <span class="tag">Commercial</span></td><td>6.0%</td><td>4.7%</td><td>Gross: new Ejari rents over DLD sale prices</td></tr>
+    <tr><td><a href="https://www.mcconeproperties.com/property-investment-in-dubai">McCone Properties</a>, 12 months to Dec 2026 <span class="tag">Commercial</span></td><td>Studio 7.1%, 1-bed 5.6%, 2-bed 3.9%, 3-bed 3.4%</td><td>4.6%</td><td>Gross, from DLD and Ejari registers; about 4.0% net for the 1-bed</td></tr>
+    <tr><td><a href="https://dubailand.gov.ae/media/o0tfgxat/annual_report_2024_english.pdf">DLD annual report 2024</a>, my arithmetic <span class="tag off">Official inputs</span></td><td>about 4.3%</td><td>about 3.3%</td><td>Average rent over average price per sq ft, all leases; a rough method</td></tr>
+  </table></div>
+  <h3>By developer tier</h3>
+  <div class="seg" id="sTier"></div>
+  <div class="kpis" id="tier"></div>
+  <p class="small">Tier figures are ranges that brokers publish (<a href="https://aigentsrealty.com/blog/top-5-dubai-developers-2026-comparison">one</a>, <a href="https://dubairealestateanalysis.com/">two</a>, <a href="https://joinoliva.com/en/learn/blog/emaar-vs-damac-developer-comparison">three</a>), so treat them as marketing-grade. Developer names are examples, not recommendations.</p>
+  <p class="small">Prices are averages of what actually sold, so they move with the mix of homes sold as well as with prices. The past is a record, not a forecast, and it includes a 2014–2020 slump.</p>
+</div></section>
+
+<section id="entry"><div class="wrap">
+  <div class="eyebrow">5 · Getting started</div>
+  <h2>A good developer, a high-growth corridor, from about $200–300k</h2>
+  <p>$200–300k is roughly AED 735k–1.1M. At that budget you’re typically looking at studios and one-bedrooms from established developers, often on <em>off-plan payment plans</em> where you pay in instalments through construction instead of all upfront. Payment schedules vary by developer, so get the full schedule in writing.</p>
+  <p>The corridor I follow most closely is Dubai South, around Al Maktoum International Airport. The airport expansion is reported at about $35 billion by <a href="https://gulfnews.com/business/aviation/dubais-35-billion-al-maktoum-airport-project-over-100000-workers-on-site-says-ceo-1.500750625">Dubai Airports’ CEO</a>, and the government’s own <a href="https://mediaoffice.ae/en/news/2026/june/15-06/hamdan-bin-mohammed-approves-al-maktoum-airport">June 2026 update</a> says work is advancing. The bet is that jobs and housing demand follow. That’s a thesis, not a fact, since the airport is years from completion.</p>
+  <h3>Where the UAE is investing</h3>
+  <p class="small">Each bubble shows the project’s announced investment amount. Tap a bubble for project details. The capital overview below is displayed as a visual snapshot, so you do not need to open the Summary tab.</p>
+<div id="uaemap">
+<!-- HEADER -->
+<div class="hdr">
+  <div>
+    <div class="hdr-title">🗺 UAE CAPITAL MAP</div>
+    <div class="hdr-sub">Amounts shown on every pin · Tap for details</div>
+  </div>
+  <div>
+    <div class="hdr-total">$748B+</div>
+    <div class="hdr-tlbl">Tracked project value</div>
+  </div>
+</div>
+
+<!-- MAP -->
+<div id="uaeMapEl"></div>
+
+<!-- TABBAR -->
+<div class="tabbar">
+  <div class="tabbtn on" id="tab-map" onclick="switchTab('map')">
+    <div class="tabbtn-icon">🗺</div>
+    <div class="tabbtn-lbl">Map</div>
+  </div>
+  <div class="tabbtn" id="tab-list" onclick="switchTab('list')">
+    <div class="tabbtn-icon">📋</div>
+    <div class="tabbtn-lbl">Projects</div>
+  </div>
+  <div class="tabbtn" id="tab-summary" onclick="switchTab('summary')">
+    <div class="tabbtn-icon">📊</div>
+    <div class="tabbtn-lbl">Summary</div>
+  </div>
+</div>
+
+<!-- DETAIL SHEET -->
+<div class="sheet hidden" id="detailSheet">
+  <div class="shdl-row">
+    <div class="shdl"></div>
+    <button class="sh-x" onclick="closeDetail()">✕</button>
+  </div>
+  <div class="sh-hero">
+    <div class="sh-emoji" id="sh-emoji">🏗</div>
+    <div class="sh-name" id="sh-name"></div>
+    <div class="sh-loc" id="sh-loc"></div>
+  </div>
+  <div class="sh-body">
+    <div class="sg" id="sh-stats"></div>
+    <div id="sh-progs"></div>
+    <div class="dv"></div>
+    <div class="slbl">About</div>
+    <div class="dtxt" id="sh-desc"></div>
+    <div class="dv"></div>
+    <div class="slbl">📈 Real Estate Impact</div>
+    <div class="ibox"><div class="itxt" id="sh-impact"></div></div>
+    <div class="dv"></div>
+    <div class="slbl">🏘 Benefiting Neighbourhoods</div>
+    <div class="nb-wrap" id="sh-nb"></div>
+    <div style="height:20px"></div>
+  </div>
+</div>
+
+<!-- LIST SHEET -->
+<div class="sheet hidden" id="listSheet">
+  <div class="shdl-row">
+    <div class="shdl"></div>
+    <button class="sh-x" onclick="closeList()">✕</button>
+  </div>
+  <div style="padding:2px 16px 8px;flex-shrink:0;">
+    <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--gold)">All Projects</div>
+  </div>
+  <div class="ls-wrap">
+    <input class="ls-inp" id="srch" placeholder="🔍  Search name or neighbourhood…" oninput="renderList()"/>
+  </div>
+  <div class="litems" id="litems"></div>
+</div>
+
+<!-- SUMMARY SHEET -->
+<div class="sheet hidden" id="summarySheet">
+  <div class="shdl-row">
+    <div class="shdl"></div>
+    <button class="sh-x" onclick="closeSummary()">✕</button>
+  </div>
+  <div style="padding:2px 16px 8px;flex-shrink:0;border-bottom:1px solid var(--border);">
+    <div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--gold)">Capital Overview</div>
+    <div style="font-size:9px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em">UAE Government & Sovereign Committed</div>
+  </div>
+  <div class="sum-scroll"><div class="sum-g" id="sumgrid"></div></div>
+</div>
+
+</div>
+  <div class="capital-summary-outside" aria-label="UAE capital map summary">
+    <div class="capital-summary-heading">
+      <div class="eyebrow">At a glance</div>
+      <h3>Where the capital is going</h3>
+      <p class="small">A snapshot of tracked government and sovereign investment by sector, project progress and expected delivery.</p>
+    </div>
+    <div class="sum-g" id="sumgridExternal"></div>
+  </div>
+  <p class="small">Project figures and impact estimates are from my own tracker and are a pre-conflict baseline (before the March 2026 regional conflict). They are estimates, not official data.</p>
+  <p>After 350+ conversations with Dubai agents, I have a decent sense of what good and bad pitches sound like. If you’d ever like an introduction to licensed agents I’m connected with, just ask. There’s no obligation, and I’d much rather you walk away informed than buy rushed.</p>
+</div></section>
+
+<section id="story"><div class="wrap">
+  <div class="eyebrow">6 · My story</div>
+  <h2>Investing abroad is nerve-wracking. I get it.</h2>
+  <p>I invested in Dubai without ever having been there, and I’ve already benefited from it. Before I did, I spent almost a year reading official sources, stress-testing the numbers, and talking to more than 350 agents. The anxiety is normal. What helped was having a process.</p>
+  <p>I’m sharing this because I wish someone had walked me through it. If you’re curious, I’m happy to tell you what I learned, including what I got wrong or what surprised me. No pitch, no pressure.</p>
+  <h3>Why the numbers made sense for us</h3>
+  <p>There’s another reason, and it’s personal. Living in the US comes with a lot of visa uncertainty for my husband and me. Dubai is a place we genuinely wouldn’t mind moving to, and the Golden Visa gives a path to long-term residence there. It requires at least AED 2 million of property, and that threshold is where a Dubai investment also made sense for us.</p>
+  <p class="small">That’s our situation, not a recommendation. Residency rules change, a visa isn’t a guarantee of anything, and moving countries has tax and immigration consequences, so talk to an immigration lawyer and a CPA before planning around it.</p>
+</div></section>
+
+<section id="tax"><div class="wrap">
+  <div class="eyebrow">7 · Taxes</div>
+  <h2>Taxes are complicated. Talk to a CPA.</h2>
+  <p>How rental income and gains are taxed depends on where you live, and cross-border reporting is where people get tripped up. I’m glad to share my own perspective, but please get advice from a CPA or tax attorney who handles foreign real estate. Questions worth bringing to them:</p>
+  <ul>
+    <li>How is foreign rental income reported, and how does depreciation work on overseas property?</li>
+    <li>Do I have foreign-account or foreign-asset reporting obligations (for example FBAR or Form 8938 for US persons)?</li>
+    <li>How are currency moves and the eventual sale taxed?</li>
+    <li>Should I hold it personally or via an entity, and what happens to the property in an estate?</li>
+    <li>If I ever relocate, how does becoming a UAE resident change my tax and immigration position at home?</li>
+  </ul>
+  <div class="note"><b>Tax rules depend on your citizenship and residency.</b> My experience is as a Canadian resident, which may not match yours.</div>
+</div></section>
+
+<section id="chat" class="cta"><div class="wrap">
+  <h2>Let’s grab a (virtual) coffee</h2>
+  <p class="lead">Want to talk through your own investing journey, Dubai or anything else? Book some time with me.</p>
+  <p style="max-width:620px;margin:0 auto 18px">If you’re a woman in tech who has wondered how to start investing, even a little, you’re especially welcome to reach out. It’s hard to find like-minded people on a financial journey, and I’m happy to chat about anything investing, not just Dubai.</p>
+  <p><a class="btn" href="https://calendar.app.google/npiEXhbNDSDKhb6P8" target="_blank" rel="noopener">Book a free chat</a></p>
+</div></section>
+
+<footer class="wrap" style="padding-bottom:48px">
+  <p class="small"><b>Disclosure.</b> I’m an individual investor, not a licensed broker, financial adviser, lawyer or tax professional. Nothing here is a recommendation to buy any property. Property values can fall, as they have in Dubai in 2026, and you can lose money. Do your own research and get independent legal, tax and financial advice.</p>
+  <p class="small"><b>Sources</b> <span class="tag off">Official</span> government or regulator; <span class="tag">Commercial</span> valuer, data provider, industry body or media.</p>
+  <ul class="src">
+    <li>Dubai 2040 Urban Master Plan: <a href="https://www.dubai2040.ae/">dubai2040.ae</a>, <a href="https://www.dm.gov.ae/wp-content/uploads/2022/11/Dubai-2040-structure-plan-executive-summary-compressed.pdf">Dubai Municipality executive summary</a>, <a href="https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/transport-and-infrastructure/dubai-2040-urban-master-plan">u.ae</a> <span class="tag off">Official</span></li>
+    <li>Dubai residential sale prices +77.47% over five years to June 2025: <a href="https://reidin.com/wp-content/uploads/2025/07/UAE-RESIDENTIAL-PROPERTY-PRICE-REPORT_202506.pdf">REIDIN UAE Residential Property Price Report, June 2025</a> <span class="tag">Index provider</span></li>
+    <li>Dubai 2025 residential index +9.81% (villas +14.83%, apartments +7.38%): Digital Dubai via <a href="https://www.wam.ae/en/article/c0ahy6u-dubai-real-estate-price-index-records-981-growth">WAM</a> <span class="tag off">Official</span></li>
+    <li>Dubai +92%, 2020 to 2025 (median resale price per sq ft, AED 719 to AED 1,382): Dubai Land Department registers, computed by <a href="https://www.mcconeproperties.com/reports/price-index">McCone Properties</a> <span class="tag">Commercial</span>. Five-year context (median window 4.9% a year; best 9.4%; weakest 0.1%): <a href="https://www.parkproperties.ae/blog/how-to-build-wealth-through-dubai-real-estate-what-a-five-year-investment-looks-like-after-costs">Park Properties’ analysis of DLD data</a> <span class="tag">Commercial</span></li>
+    <li>Dubai average prices per m² for apartments and villas, 2007–2024: <a href="https://dubailand.gov.ae/media/o0tfgxat/annual_report_2024_english.pdf">Dubai Land Department annual report 2024</a> <span class="tag off">Official</span>. The 2025 figures on this page are my estimate from these plus the index above.</li>
+    <li>Dubai yields: <a href="https://reidin.com/wp-content/uploads/2025/07/Dubai-Residential-The-Rentennial-Examining-the-Rental-Market-Since-2015.pdf">REIDIN</a>, <a href="https://www.dubairealestatedata.com/yields">dubairealestatedata.com</a>, <a href="https://www.mcconeproperties.com/property-investment-in-dubai">McCone Properties</a> (also the all-homes price series) <span class="tag">Commercial</span>. Developer-tier ranges: <a href="https://aigentsrealty.com/blog/top-5-dubai-developers-2026-comparison">Aigents</a>, <a href="https://dubairealestateanalysis.com/">Dubai Real Estate Analysis</a>, <a href="https://joinoliva.com/en/learn/blog/emaar-vs-damac-developer-comparison">Oliva</a> <span class="tag">Broker</span></li>
+    <li>2026 correction: ValuStrat −10% since 28 Feb, via <a href="https://www.zawya.com/en/press-release/research-and-studies/valustrat-dubai-residential-vpi-june-2026-dubai-residential-market-sees-softer-price-decline-and-stronger-sales-in-june-qi14vgjg">Zawya</a> <span class="tag">Commercial</span></li>
+    <li>Airport and port rankings: <a href="https://aci.aero/resources/busiest-airports-in-the-world/">ACI World</a> <span class="tag off">Industry body</span>, <a href="https://www.arabianbusiness.com/business/transport/jebel-ali-first-arab-port-top-10">Arabian Business</a> <span class="tag">Media</span></li>
+    <li>US +47%, 2020 to 2025: <a href="https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-1.8-percent-year-over-year-up-0.8-percent-quarter-over-quarter">FHFA</a> annual House Price Index <span class="tag off">Official</span></li>
+    <li>Canada about +18%, 2020 to 2025: <a href="https://www.crea.ca/media-hub/news/home-sales-in-canada-end-2025-quietly/">CREA</a> national average sale price ($567,332 in 2020 to $672,000 in 2025) <span class="tag">Realtor body</span></li>
+    <li>India about +23%, 2020 to 2025: Reserve Bank of India House Price Index, via the <a href="https://fred.stlouisfed.org/data/QINN628BIS">BIS nominal series on FRED</a> (Q4 2020 to Q4 2025) <span class="tag off">Official</span></li>
+    <li>Al Maktoum airport: <a href="https://mediaoffice.ae/en/news/2026/june/15-06/hamdan-bin-mohammed-approves-al-maktoum-airport">Dubai Media Office</a> <span class="tag off">Official</span>; cost per <a href="https://gulfnews.com/business/aviation/dubais-35-billion-al-maktoum-airport-project-over-100000-workers-on-site-says-ceo-1.500750625">Gulf News</a> <span class="tag">Media</span></li>
+    <li>Registration fee: <a href="https://emart.dubailand.gov.ae/TermsOfUse.aspx">DLD terms</a>, <a href="https://www.mediaoffice.ae/en/news/2021/may/31-05/dld-calls-on-developers">Dubai Media Office</a>; approved developers: <a href="https://dubailand.gov.ae/en/eservices/approved-real-estate-developers/#/">DLD</a> <span class="tag off">Official</span></li>
+    <li>Golden Visa: <a href="https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa">u.ae</a>, <a href="https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor">DLD service</a>, <a href="https://uaelegislation.gov.ae/en/legislations/1601/regulations/836/download">Cabinet resolution</a> <span class="tag off">Official</span></li>
+    <li>UAE AI: <a href="https://www.mediaoffice.abudhabi/en/technology/global-tech-alliance-launches-stargate-uae/">Abu Dhabi Media Office</a>, <a href="https://www.wam.ae/en/article/c0bot8j-uae-government-announces-strategic-knowledge">WAM</a> <span class="tag off">Official</span>; plan revisions: <a href="https://www.internazionale.it/ultime-notizie-reuters/2026/09/11/exclusive-uae-revises-ai-data-center-plan-after-iranian-attacks-sources-say">Reuters</a> <span class="tag">Media</span></li>
+    <li>US travel advisory for the UAE: <a href="https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html">U.S. State Department</a> <span class="tag off">Official</span>. Check the current level.</li>
+    <li>School ratings: KHDA results as reported by <a href="https://gulfnews.com/living-in-uae/education/dubais-23-outstanding-private-schools-rated-by-khda-1.500227394">Gulf News</a>; KHDA inspections were paused for most schools in 2025–26 and are due to resume <span class="tag">Media</span></li>
+  </ul>
+  <p class="small">Data as of December 2026. Figures change; verify before acting.</p>
+</footer>
+
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function f(n,d){return n.toLocaleString("en-US",{maximumFractionDigits:d||0})}
+
+function seg(id,items,cur,cb){
+  var el=$(id),b="";
+  items.forEach(function(it){b+='<button type="button" data-k="'+it[0]+'" aria-pressed="'+(it[0]===cur)+'">'+it[1]+'</button>'});
+  el.innerHTML=b;
+  el.onclick=function(e){var t=e.target.closest("button");if(t){cb(t.getAttribute("data-k"));seg(id,items,t.getAttribute("data-k"),cb)}};
+}
+var R=2025;
+var A=[[2010,11775],[2014,14182],[2021,14719],[2024,19488],[2025,19488*1.0738]];
+var V=[[2010,5500],[2016,9134],[2020,7575],[2024,14605],[2025,14605*1.1483]];
+var ALL=[[2013,928],[2014,991],[2015,928],[2016,913],[2017,894],[2018,864],[2019,766],[2020,719],[2021,877],[2022,1053],[2023,1140],[2024,1240],[2025,1382]];
+var T={
+ apt:{d:A,u:"AED per m²",off:1,est:1,src:"DLD annual report 2024, extended to 2025 with Digital Dubai’s official apartment index change"},
+ vil:{d:V,u:"AED per m²",off:1,est:1,src:"DLD annual report 2024, extended to 2025 with Digital Dubai’s official villa index change"},
+ all:{d:ALL,u:"AED per sq ft",off:0,est:0,src:"Median resale price from DLD registers, computed by McCone Properties"}
+};
+var Y={
+ apt:[["15-year high","7.0%","Oct 2015",15],["2015–19 average","6.4%","before the pandemic",10],["2021 to now, average","6.0%","REIDIN",5],["Latest, May 2025","6.4%","REIDIN",5]],
+ vil:[["15-year high","6.3%","May 2011",15],["2015–19 average","5.2–5.5%","before the pandemic",10],["2021 to now, average","5.3%","REIDIN",5],["Latest, May 2025","4.8%","REIDIN",5]],
+ all:[["Gross yield, median home","5.2%","DLD registers, McCone",5],["After costs, 1-bed example","about 4.0%","after service charge and 5% management",5]]
+};
+var TI={
+ prem:["Premium master developers","e.g. Emaar, Nakheel, Meraas","about 5–7%","brokers report about 10–25% over comparable stock"],
+ mid:["Mid-market developers","e.g. DAMAC, Sobha","about 5.5–7.5%","roughly at market level"],
+ val:["Value developers","e.g. Azizi, Danube, Samana","about 6.5–8%+","not typically a premium"]
+};
+var st={ty:"apt",hz:"10",ti:"prem"};
+function pick(d,H){var tg=R-H,b=d[0];d.slice(0,-1).forEach(function(p){if(Math.abs(p[0]-tg)<Math.abs(b[0]-tg))b=p});return b}
+function chart(d,s){
+  var W=600,H=290,Lf=62,Rt=14,Tp=14,Bt=32,x0=2009.5,x1=2025.5,mx=Math.max.apply(null,d.map(function(p){return p[1]}))*1.1;
+  var X=function(x){return Lf+(x-x0)/(x1-x0)*(W-Lf-Rt)},Yc=function(v){return Tp+(1-v/mx)*(H-Tp-Bt)},h="",sparse=d.length<8?' stroke-dasharray="6 5"':"";
+  for(var i=0;i<=4;i++){var v=mx*i/4,yy=Yc(v);h+='<line x1="'+Lf+'" x2="'+(W-Rt)+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--line)"/><text x="'+(Lf-6)+'" y="'+(yy+5)+'" text-anchor="end" font-size="15" fill="var(--mute)">'+f(v)+'</text>'}
+  [2010,2015,2020,2025].forEach(function(y){h+='<text x="'+X(y)+'" y="'+(H-8)+'" text-anchor="middle" font-size="15" fill="var(--mute)">'+y+'</text>'});
+  var pl=function(a){return a.map(function(p){return X(p[0])+","+Yc(p[1])}).join(" ")};
+  h+='<polyline points="'+pl(d)+'" fill="none" stroke="var(--mute)" stroke-width="2"'+sparse+'/>';
+  h+='<polyline points="'+pl(d.filter(function(p){return p[0]>=s[0]}))+'" fill="none" stroke="var(--acc)" stroke-width="3.5"'+sparse+'/>';
+  d.forEach(function(p){var on=p[0]>=s[0];h+='<circle cx="'+X(p[0])+'" cy="'+Yc(p[1])+'" r="'+(on?6:4.5)+'" fill="'+(on?"var(--acc)":"var(--mute)")+'"/>'});
+  $("chart").innerHTML=h;
+}
+function render(){
+  var t=T[st.ty],d=t.d,e=d[d.length-1],s=pick(d,+st.hz),yrs=e[0]-s[0],tot=e[1]/s[1]-1,cg=Math.pow(e[1]/s[1],1/yrs)-1,col=tot>=0?"var(--good)":"var(--bad)";
+  $("kpis").innerHTML='<div class="kpi"><span>Price change, '+s[0]+' to '+R+(t.est?' (est.)':'')+'</span><b style="color:'+col+'">'+(tot>=0?"+":"")+f(tot*100)+'%</b><span>about '+f(cg*100,1)+'% a year over '+yrs+' years</span></div>'+
+   '<div class="kpi"><span>'+t.u+'</span><b>'+f(s[1])+' → '+f(e[1])+'</b><span>'+(yrs!==+st.hz?'Nearest data point to '+(R-st.hz)+'; earlier data isn’t available.':'Exact window.')+'</span></div>'+
+   '<div class="kpi"><span>Source</span><span style="color:var(--ink)">'+t.src+'</span><span class="tag '+(t.off?'off':'')+'">'+(t.off?'Official':'Commercial')+'</span></div>';
+  chart(d,s);
+  $("cnote").textContent=(d.length<8?'Dots are the official data points I could find; the lines between them are not interpolated data. ':'Yearly medians of completed resales, off-plan excluded. ')+'2025 is '+(t.est?'my estimate: the DLD 2024 level moved by the official 2025 index change.':'the year’s registered median.')+' Vertical axis: '+t.u+'.';
+  var yh="";Y[st.ty].forEach(function(c){if(c[3]<=+st.hz)yh+='<div class="kpi"><span>'+c[0]+'</span><b>'+c[1]+'</b><span>'+c[2]+'</span></div>'});
+  $("yk").innerHTML=yh;
+}
+function tier(){var x=TI[st.ti];$("tier").innerHTML='<div class="kpi"><span>Gross yield, as brokers publish it</span><b>'+x[2]+'</b><span>'+x[1]+'</span></div><div class="kpi"><span>Resale premium</span><b style="font-size:18px">'+x[3]+'</b><span>Broker-reported</span></div>'}
+seg("sType",[["apt","Apartments"],["vil","Villas"],["all","All homes"]],st.ty,function(k){st.ty=k;render()});
+seg("sHz",[["5","5 years"],["10","10 years"],["15","15 years"]],st.hz,function(k){st.hz=k;render()});
+seg("sTier",[["prem","Premium"],["mid","Mid-market"],["val","Value"]],st.ti,function(k){st.ti=k;tier()});
+render();tier();
+
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────────────
+const P=[
+  {id:'stargate', name:'Stargate UAE AI Campus',         emoji:'🤖', lat:24.428, lng:54.619, cat:'tech',       color:'#0f766e', amount:'$100B+', n:100,  spent:4,  built:8,   delivery:'2026–2030',          yr:2030, entity:'OpenAI · Oracle · SoftBank · UAE Gov · G42', status:'Construction Beginning', sc:'#b45309', jobs:'50,000+', desc:"5GW AI compute campus — world's largest. 200MW Phase 1 live 2026. Abu Dhabi becomes the global AI capital.", impact:'Abu Dhabi tech jobs +50,000 high-income roles. Al Reem, Saadiyat, Khalifa City: professional rental surge 2026–2030.', nb:['Masdar City','Khalifa City A','Khalifa City B','Al Raha Beach','Yas Island','Al Reef','Al Shamkha'], loc:'Masdar City Corridor, Abu Dhabi'},
+  {id:'airport',  name:'Al Maktoum International Airport',emoji:'✈️', lat:24.896, lng:55.164, cat:'infra',      color:'#1d4ed8', amount:'$35B',   n:35,   spent:28, built:32,  delivery:'2030 Phase 1',          yr:2030, entity:'Dubai Government / RTA / Emaar', status:'Under Construction', sc:'#b45309', jobs:'100,000+', desc:"World's largest airport — 260M pax/year. Phase 1: 5 runways. Emirates hub moves from DXB. Dubai South becomes a full city.", impact:'Dubai South, Emaar South, Town Square, Mudon: +40–60% appreciation by 2035. Entire SW Dubai corridor re-prices.', nb:['Dubai South','Emaar South','Town Square','Mudon','IMPZ','Jebel Ali Village','Discovery Gardens','Dubai Investments Park'], loc:'Dubai South, Jebel Ali Corridor'},
+  {id:'palmja',   name:'Palm Jebel Ali',                  emoji:'🌴', lat:24.994, lng:55.028, cat:'realestate', color:'#16a34a', amount:'$20B',   n:20,   spent:22, built:18,  delivery:'Phase 1: 2028',         yr:2028, entity:'Nakheel / Dubai Government', status:'Phase 1 Active', sc:'#b45309', jobs:'40,000+', desc:'Twice the size of Palm Jumeirah. 16 fronds, 80km+ coastline, 35,000 units, 80 hotels. AED 15B Phase 1 sold in weeks.', impact:'Jebel Ali, Discovery Gardens, Jumeirah Islands: +35–50% on Phase 1 handovers.', nb:['Jebel Ali','Discovery Gardens','Jumeirah Islands','Al Furjan','Ibn Battuta area'], loc:'Palm Jebel Ali, Jebel Ali'},
+  {id:'barakah',  name:'Barakah Nuclear Plant',           emoji:'⚡', lat:24.096, lng:52.228, cat:'energy',     color:'#b45309', amount:'$20B',   n:20,   spent:98, built:100, delivery:'✅ All Units Operational', yr:2025, entity:'ENEC / NAWAH', status:'Complete & Operational', sc:'#16a34a', jobs:'5,000+', desc:"Arab world's first nuclear plant. 5,600 MW — 25% of UAE electricity. All 4 units operational 2025.", impact:'Enables Stargate AI campus. Abu Dhabi industrial energy cost advantage. Ruwais downstream expansion.', nb:['Al Dhafra','Ruwais','Al Mirfa','Al Sila'], loc:'Barakah, Al Dhafra, Abu Dhabi'},
+  {id:'wynn',     name:'Wynn Al Marjan Island',           emoji:'🎰', lat:25.660, lng:55.880, cat:'tourism',    color:'#8a6a20', amount:'$5.1B',  n:5.1,  spent:55, built:60,  delivery:'Q4 2027',               yr:2027, entity:'Wynn Resorts / RAK Gov / GCGRA', status:'Under Construction', sc:'#b45309', jobs:'9,000+', desc:"UAE's first licensed gaming resort. 1,500+ rooms, 275 table games. GGR $1–1.66B/year. 305m tower.", impact:'Al Marjan +80–150% by 2030. Visitors: 1.2M → 5.5M/year. Highest yield waterfront in UAE.', nb:['Al Marjan Island','Mina Al Arab','Al Hamra Village','RAK City Centre','Hayat Island'], loc:'Al Marjan Island, Ras Al Khaimah'},
+  {id:'disney',   name:'Disneyland Abu Dhabi',            emoji:'🏰', lat:24.482, lng:54.597, cat:'tourism',    color:'#8a6a20', amount:'$5B+',   n:5,    spent:8,  built:5,   delivery:'2030–2033',             yr:2033, entity:'Disney / Miral / Abu Dhabi Government', status:'Design & Approvals', sc:'#dc2626', jobs:'30,000+', desc:'Sixth Disney park globally — Yas Island. Construction jobs 8–12K from 2027. Ferrari World & Yas Waterworld adjacent.', impact:'Yas Island +35–55% by 2030. Not yet priced in. Khalifa City, Al Raha: professional overflow.', nb:['Yas Island','Khalifa City A','Al Raha Beach','Al Reef','Saadiyat Island','Reem Island'], loc:'Yas Island, Abu Dhabi'},
+  {id:'mgm',      name:'MGM + Bellagio + Aria Island',    emoji:'🎭', lat:25.215, lng:55.222, cat:'tourism',    color:'#8a6a20', amount:'$3B+',   n:3,    spent:12, built:10,  delivery:'2028–2030',             yr:2029, entity:'Wasl Properties / MGM Resorts', status:'Design Phase', sc:'#dc2626', jobs:'15,000+', desc:"Three Las Vegas brands on The Island — Wasl's new offshore Jumeirah development. 2,000+ hotel keys.", impact:'Palm Jumeirah, JBR, Dubai Marina: +8–12% tourism uplift.', nb:['Jumeirah Beach Residence','Dubai Marina','Palm Jumeirah','Jumeirah 1','Jumeirah 2'], loc:'The Island (off Jumeirah coast), Dubai'},
+  {id:'metro',    name:'Dubai Metro Blue Line',           emoji:'🚇', lat:25.255, lng:55.378, cat:'infra',      color:'#1d4ed8', amount:'$5B',    n:5,    spent:15, built:18,  delivery:'2029–2031',             yr:2030, entity:'RTA Dubai', status:'Tender 2026', sc:'#b45309', jobs:'25,000+', desc:'30+ stations, 43km. Creek Harbour → Deira → Dubai Islands → Mirdif → Silicon Oasis → Academic City.', impact:'Dubai Islands, Mirdif, Silicon Oasis: 20–30% premium. Al Khail Gate, Ras Al Khor: +15% lift.', nb:['Dubai Creek Harbour','Festival City','Mirdif','Silicon Oasis','Academic City','International City','Ras Al Khor','Dubai Islands'], loc:'Dubai Creek → Islands → Silicon Oasis'},
+  {id:'difc',     name:'DIFC Expansion — 1.7M sqft',     emoji:'🏦', lat:25.213, lng:55.280, cat:'tech',       color:'#0f766e', amount:'$4B',    n:4,    spent:45, built:55,  delivery:'2026–2028',             yr:2027, entity:'DIFC Authority', status:'Towers Under Construction', sc:'#b45309', jobs:'15,000+', desc:'DIFC Square (Q1 2026), Innovation Two (Aug 2026), Immersive Tower (Jul 2027). Workforce 50,200 growing 4,000/yr.', impact:'Dubai Hills, Business Bay, Creek Harbour: AED 25K–80K/month earner demand.', nb:['Downtown Dubai','Business Bay','DIFC','Zabeel','Dubai Hills Estate','Al Wasl','Jumeirah 1'], loc:'DIFC, Downtown Dubai'},
+  {id:'saadiyat', name:'Saadiyat Cultural District',      emoji:'🎨', lat:24.534, lng:54.440, cat:'realestate', color:'#7c3aed', amount:'$4B+',   n:4,    spent:65, built:70,  delivery:'2025–2028',             yr:2027, entity:'DCT Abu Dhabi / TDIC / Aldar', status:'Multiple Openings', sc:'#16a34a', jobs:'12,000+', desc:'Guggenheim AD (Frank Gehry, 2026), Zayed National Museum (2025), teamLab Phenomena. UNESCO beach = permanent supply cap.', impact:'Saadiyat villas +28% YoY H1 2025. Permanent supply cap. Jubail Island and Al Reem overflow demand.', nb:['Saadiyat Island','Jubail Island','Al Reem Island','Al Maryah Island','Corniche AD','Khalidiyah'], loc:'Saadiyat Island, Abu Dhabi'},
+  {id:'solar',    name:'MBR Solar Park — 5GW',           emoji:'☀️', lat:24.748, lng:55.374, cat:'energy',     color:'#b45309', amount:'$13.6B', n:13.6, spent:72, built:80,  delivery:'2030',                  yr:2030, entity:'DEWA / Dubai Government / Masdar', status:'Phase 5 Under Construction', sc:'#b45309', jobs:'30,000+', desc:"World's largest single-site solar at 5GW. Powers 1.3M homes. Phase 4 complete, Phase 6 active.", impact:'Dubai South energy cost advantage. LEED properties: +8–12% rental premium.', nb:['Dubai South','Emaar South','Town Square','IMPZ'], loc:'Seih Al Dahal, South Dubai'},
+  {id:'dilands',  name:'Dubai Islands — Nakheel (5 Islands)',emoji:'🏝️', lat:25.304, lng:55.331, cat:'realestate', color:'#16a34a', amount:'$15B',   n:15,   spent:30, built:28,  delivery:'2027–2030',             yr:2029, entity:'Nakheel / Dubai Government', status:'99 Projects Active', sc:'#16a34a', jobs:'50,000+', desc:'5 islands (A–E), 17 sq km, 21km beach, 38,479 units, 87 hotels/resorts (16,215 keys), 9 marinas, 2 golf courses (18+9 hole). Island A: Mixed-use core, mall, 28,563 mid-density apts. Island B: Integrated resorts & beach villas, Rixos resort. Island C: Oasis Island — 18-hole golf, wellness/eco/family resorts, private villa enclaves. Island D: Sports Country Club — 9-hole golf, tennis & soccer academy. Island E: Luxury Estates — signature estate lots, private marina & clubhouse. Dubai 2040 goal: public beach +400%, hotel land +134%.', impact:'AED 2,162 → target AED 5,000–7,000/sqft by 2030. Metro Blue Line station planned. Deira/Al Mamzar neighbourhoods: +20–35% uplift. Peak Dubai waterfront play at lowest current entry price.', nb:['Deira','Port Saeed','Al Rigga','Al Qusais','Al Nahda','Bur Dubai','Hor Al Anz','Al Mamzar'], loc:'Dubai Islands (A–E), Deira/North Dubai'},
+  {id:'creek',    name:'Dubai Creek Harbour',             emoji:'🌆', lat:25.198, lng:55.357, cat:'realestate', color:'#16a34a', amount:'$10B',   n:10,   spent:42, built:45,  delivery:'2026–2030',             yr:2029, entity:'Emaar / Dubai Holding', status:'Phase 1 Delivering', sc:'#16a34a', jobs:'35,000+', desc:"55,000 units at full build-out. Dubai Square (world's largest mall, 2028). Creek Tower restart 2030. 88% occupancy.", impact:'Creek Tower restart: +15–25% within 1km. Dubai Square establishes rental benchmarks.', nb:['Dubai Creek Harbour','Ras Al Khor','Nad Al Sheba','Festival City','Al Jadaf'], loc:'Dubai Creek, Ras Al Khor'},
+  {id:'expo',     name:'Expo City Dubai Phase 2',         emoji:'🌐', lat:25.066, lng:55.171, cat:'realestate', color:'#16a34a', amount:'$3B',    n:3,    spent:60, built:65,  delivery:'Phase 2: 2027',         yr:2027, entity:'Expo City Authority / Dubai Government', status:'300+ Companies Operational', sc:'#16a34a', jobs:'25,000+', desc:'Permanent innovation district. 300+ companies, UN HQ. Phase 2: AED 11B. Target 400,000 residents by 2030.', impact:'Dubai South residential anchor. Professional tenants (AED 18–45K/month).', nb:['Dubai South','Emaar South','Jebel Ali','Discovery Gardens','IMPZ','Al Furjan'], loc:'Dubai South, Al Maktoum corridor'},
+  {id:'ruwais',   name:'ADNOC Ruwais LNG',               emoji:'🛢️', lat:24.113, lng:52.730, cat:'energy',     color:'#b45309', amount:'$5.5B',  n:5.5,  spent:35, built:38,  delivery:'2028',                  yr:2028, entity:'ADNOC / TechnipEnergies / JGC', status:'Under Construction', sc:'#b45309', jobs:'20,000+', desc:"First clean-powered LNG export in MENA. Doubles UAE LNG to 15 Mtpa. Ruwais township: 3,000+ new housing units.", impact:'Ruwais new residential township. Energy worker housing: 8–10% rental yields.', nb:['Ruwais','Al Mirfa','Al Sila','Jebel Dhanna'], loc:'Ruwais Industrial City, Al Dhafra'},
+  {id:'msoft',    name:'Microsoft / G42 Data Centres',   emoji:'💻', lat:24.427, lng:54.614, cat:'tech',       color:'#0f766e', amount:'$7.9B',  n:7.9,  spent:38, built:42,  delivery:'2026–2029',             yr:2028, entity:'Microsoft / G42 / Mubadala', status:'Active Construction', sc:'#16a34a', jobs:'20,000+', desc:'$5.2B data centre + $1.5B equity + $1.2B support. 200MW Khazna capacity. Azure cloud + AI.', impact:'Masdar City, Khalifa City A: tech professional rental demand surge.', nb:['Masdar City','Khalifa City A','Khalifa City B','Muroor'], loc:'Masdar City / Khazna Campus, Abu Dhabi'},
+  {id:'rail',     name:'Etihad Rail — Passenger Phase',  emoji:'🚄', lat:24.254, lng:54.477, cat:'infra',      color:'#1d4ed8', amount:'$11B',   n:11,   spent:65, built:70,  delivery:'2030 full network',     yr:2030, entity:'Mubadala / UAE Federal Government', status:'Stage 2 Complete', sc:'#b45309', jobs:'40,000+', desc:'1,200km network. All 7 Emirates. Abu Dhabi ↔ Dubai in 30–50 min. Passenger launch 2030.', impact:'Properties within 1km of stations: +15–20% appreciation. Creates UAE 1-hour commute zone.', nb:['Al Ghadeer','Khalifa City','Abu Dhabi CBD','Dubai South','Jebel Ali','Sharjah','Fujairah City'], loc:'Abu Dhabi → Dubai → Northern Emirates'},
+  {id:'meydan',   name:'Meydan Horizon & Eastern Extension', emoji:'🏇', lat:25.175, lng:55.320, cat:'realestate', color:'#92400e', amount:'$8B',    n:8,    spent:20, built:18,  delivery:'2026–2030',             yr:2029, entity:'Meydan Group / Dubai Government', status:'Plots Released / Active Construction', sc:'#b45309', jobs:'30,000+', desc:'89 ha mixed-use development. Total GFA 2,002,342 sqm. Crystal Lagoon spine — key value-add vs original canal plan. High-density residential (1,301–1,600+ pph), hotel, offices, retail. Adjacent to Meydan Racecourse, Ras Al Khor Wildlife Sanctuary (flamingo habitat visible from units). Proposed underground metro line extension by 2030. Site bounded by Dubai–Al Ain Rd, Ras Al Khor Rd, Al Manama Rd.', impact:'Ras Al Khor, Nad Al Sheba, Dubai Design District (d3): uplift. Crystal Lagoon creates unique amenity edge. Metro line = 20–30% premium at stations.', nb:['Nad Al Sheba','Ras Al Khor','Dubai Design District','Meydan One','Zabeel 2','Dubai Creek Harbour','Al Jadaf'], loc:'Meydan, Nad Al Sheba, Dubai'},
+  {id:'deiramall',name:'Deira Mall + Night Souk',        emoji:'🛍️', lat:25.310, lng:55.360, cat:'tourism',    color:'#8a6a20', amount:'$2B',    n:2,    spent:40, built:38,  delivery:'2027–2028',             yr:2028, entity:'Nakheel / Dubai Government', status:'Under Construction', sc:'#b45309', jobs:'10,000+', desc:'600,000+ sqm GLA. Heritage Night Souk + Deira Mall waterfront megamall. Retail anchor for Dubai Islands (Island A mall is centrepiece). Part of Dubai Islands Stage 2 vision plan.', impact:'Dubai Islands STR: 58% → 72%+ occupancy. Deira residential revival. Completes Island A mixed-use core.', nb:['Dubai Islands','Deira','Al Rigga','Port Saeed','Hor Al Anz','Baniyas'], loc:'Dubai Islands, Deira'},
+  {id:'creektower',name:'Dubai Creek Tower Restart',     emoji:'🗼', lat:25.199, lng:55.363, cat:'realestate', color:'#16a34a', amount:'$1.3B',  n:1.3,  spent:38, built:25,  delivery:'2030',                  yr:2030, entity:'Emaar / Dubai Holding', status:'Design Revision', sc:'#dc2626', jobs:'8,000+', desc:'Originally taller than Burj Khalifa. Redesigned post-pause. Observation deck + hotel + residences.', impact:'1km radius: +20–25% premium on restart announcement.', nb:['Dubai Creek Harbour','Festival City','Ras Al Khor','Al Jadaf'], loc:'Dubai Creek Harbour'},
+];
+
+// ── MAP ───────────────────────────────────────────────────────────────────────
+const map = L.map('uaeMapEl',{scrollWheelZoom:false,
+  center:[24.8,54.8], zoom:7,
+  zoomControl:true,
+  attributionControl:false,
+  maxZoom:17, minZoom:5
+});
+
+// Real street map — Esri World Street Map tiles: roads, place names, parks
+// and water, the closest free look to Google Maps. CARTO's tiles now need
+// an API key (they render an "API key required" watermark), so this uses
+// Esri's free tiles instead — no key needed. Attribution is required by
+// Esri's terms, so it stays visible (bottom left).
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 19,
+  attribution: 'Tiles &copy; Esri &mdash; Source: Esri, HERE, Garmin, FAO, NOAA, USGS, &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, and the GIS User Community'
+}).addTo(map);
+L.polygon([[24.07,51.58],[24.1,52.3],[24.12,52.75],[24.2,53.5],[24.25,54.0],[24.45,54.2],[24.47,54.37],[24.7,54.7],[25.0,55.05],[25.28,55.30],[25.41,55.45],[25.56,55.55],[25.79,55.95],[25.97,56.07],[25.62,56.27],[25.35,56.37],[25.12,56.36],[24.95,56.35],[24.8,56.2],[24.5,55.95],[24.25,55.8],[23.95,55.75],[23.6,55.5],[23.1,55.65],[22.63,55.2],[22.9,52.0]],{color:'#8a6a20',weight:2,fillColor:'#f3ecdb',fillOpacity:0,interactive:false}).addTo(map);
+
+// Position zoom control above tabbar
+L.control.zoom({position:'bottomright'}).addTo(map);
+
+// Attribution (bottom left) and a metric scale bar, as on Google Maps.
+// The scale bar is hidden on small screens by CSS.
+L.control.attribution({position:'bottomleft', prefix:false}).addTo(map);
+L.control.scale({position:'bottomleft', imperial:false}).addTo(map);
+
+// ── STATE ─────────────────────────────────────────────────────────────────────
+let activeCat='all', activeYr=null;
+let mkrs={}, circles={};
+
+// ── MARKERS ───────────────────────────────────────────────────────────────────
+function makeIcon(p){
+  // Google-style teardrop pin, sized slightly by announced investment.
+  // The emoji sits in the pin; the committed amount is on the pill below,
+  // so it stays visible without tapping.
+  const w = Math.max(26, Math.min(36, 20 + Math.sqrt(p.n) * 2.4));
+  const h = Math.round(w * 1.4);
+  const iw = Math.max(w + 18, 62);
+  return L.divIcon({
+    html:`<div style="display:flex;flex-direction:column;align-items:center;width:${iw}px">
+      <svg width="${w}" height="${h}" viewBox="0 0 30 42" style="display:block;filter:drop-shadow(0 2px 4px rgba(0,0,0,.3))"><path d="M15 1C7.3 1 1 7.3 1 15c0 10.6 14 26 14 26s14-15.4 14-26C29 7.3 22.7 1 15 1z" fill="${p.color}" stroke="#fff" stroke-width="1.5"/><text x="15" y="15" dy=".35em" text-anchor="middle" font-size="13">${p.emoji}</text></svg>
+      <div class="pin-amt" style="border-color:${p.color};color:${p.color}">${p.amount}</div>
+    </div>`,
+    className:'', iconSize:[iw, h + 24], iconAnchor:[iw/2, Math.round(h * 41 / 42)], popupAnchor:[0, -h - 2]
+  });
+}
+
+function getVis(){
+  return P.slice();
+}
+
+function buildMarkers(){
+  Object.values(mkrs).forEach(m=>m.remove());
+  Object.values(circles).forEach(c=>c.remove());
+  mkrs={}; circles={};
+
+  getVis().forEach(p=>{
+    // Radius circle
+    const c=L.circle([p.lat,p.lng],{
+      radius:(Math.max(8,Math.min(15,p.n/8+4)))*1000,
+      color:p.color, fillColor:p.color,
+      fillOpacity:0.08, weight:1.5, opacity:0.5, dashArray:'4 4'
+    }).addTo(map);
+    c.on('click',()=>openDetail(p));
+    circles[p.id]=c;
+
+    const m=L.marker([p.lat,p.lng],{icon:makeIcon(p)}).addTo(map);
+    m.on('click',()=>openDetail(p));
+    mkrs[p.id]=m;
+  });
+}
+
+// ── DETAIL ────────────────────────────────────────────────────────────────────
+function openDetail(p){
+  map.flyTo([p.lat,p.lng],Math.max(10,map.getZoom()),{duration:0.7,easeLinearity:0.5});
+  Object.entries(circles).forEach(([id,c])=>
+    c.setStyle({fillOpacity:id===p.id?.16:.06,weight:id===p.id?2:1.2}));
+
+  document.getElementById('sh-emoji').textContent=p.emoji;
+  document.getElementById('sh-name').textContent=p.name;
+  document.getElementById('sh-loc').textContent='📍 '+p.loc;
+
+  const sp=(p.n*p.spent/100).toFixed(1);
+  document.getElementById('sh-stats').innerHTML=`
+    <div class="sg-box"><div class="sg-l">Committed</div><div class="sg-v" style="color:${p.color}">${p.amount}</div></div>
+    <div class="sg-box"><div class="sg-l">Delivery</div><div class="sg-v" style="color:var(--amber);font-size:12px">${p.delivery}</div></div>
+    <div class="sg-box"><div class="sg-l">Jobs Created</div><div class="sg-v" style="color:var(--green)">${p.jobs}</div></div>
+    <div class="sg-box"><div class="sg-l">Entity</div><div class="sg-v" style="font-size:9px;color:var(--dim);font-weight:400;line-height:1.5">${p.entity}</div></div>`;
+
+  document.getElementById('sh-progs').innerHTML=`
+    <div class="pr">
+      <div class="pr-top"><span class="pr-lbl">Capital Deployed</span><span class="pr-pct" style="color:${p.color}">$${sp}B / ${p.amount} · ${p.spent}%</span></div>
+      <div class="pr-track"><div class="pr-fill" style="width:${p.spent}%;background:${p.color}"></div></div>
+    </div>
+    <div class="pr">
+      <div class="pr-top"><span class="pr-lbl">Construction</span><span class="pr-pct" style="color:var(--green)">${p.built}% complete</span></div>
+      <div class="pr-track"><div class="pr-fill" style="width:${p.built}%;background:linear-gradient(90deg,#16a34a,#4ade80)"></div></div>
+    </div>`;
+
+  document.getElementById('sh-desc').textContent=p.desc;
+  document.getElementById('sh-impact').textContent=p.impact;
+  document.getElementById('sh-nb').innerHTML=p.nb.map(n=>`<span class="nb-tag">${n}</span>`).join('');
+
+  // Reset scroll
+  document.querySelector('#detailSheet .sh-body').scrollTop=0;
+
+  showSheet('detailSheet');
+  hideSheet('listSheet');
+  hideSheet('summarySheet');
+}
+
+function closeDetail(){
+  hideSheet('detailSheet');
+  Object.values(circles).forEach(c=>c.setStyle({fillOpacity:.08,weight:1.5}));
+}
+
+// ── SHEET HELPERS ─────────────────────────────────────────────────────────────
+function showSheet(id){
+  const el=document.getElementById(id);
+  el.classList.remove('hidden');
+  setTimeout(()=>el.classList.add('show'),10);
+}
+function hideSheet(id){
+  const el=document.getElementById(id);
+  el.classList.remove('show');
+  setTimeout(()=>el.classList.add('hidden'),330);
+}
+function closeList(){ hideSheet('listSheet'); }
+function closeSummary(){ hideSheet('summarySheet'); }
+
+// ── LIST ──────────────────────────────────────────────────────────────────────
+function renderList(){
+  const q=(document.getElementById('srch')?.value||'').toLowerCase();
+  const el=document.getElementById('litems'); el.innerHTML='';
+  getVis()
+    .filter(p=>!q||p.name.toLowerCase().includes(q)||p.nb.some(n=>n.toLowerCase().includes(q))||p.loc.toLowerCase().includes(q))
+    .sort((a,b)=>b.n-a.n)
+    .forEach(p=>{
+      const d=document.createElement('div'); d.className='litem';
+      d.innerHTML=`
+        <div class="li-e">${p.emoji}</div>
+        <div class="li-b">
+          <div class="li-n">${p.name}</div>
+          <div class="li-r">
+            <span class="li-a" style="color:${p.color}">${p.amount}</span>
+            <span class="li-c" style="background:${p.color}18;color:${p.color};border:1px solid ${p.color}44">${p.cat}</span>
+          </div>
+          <div class="li-d">📅 ${p.delivery} · 👷 ${p.jobs}</div>
+          <div class="li-pg"><div class="li-pgf" style="width:${p.built}%;background:${p.color}"></div></div>
+        </div>
+        <div class="li-ch">›</div>`;
+      d.onclick=()=>{
+        hideSheet('listSheet');
+        setTimeout(()=>openDetail(p),350);
+      };
+      el.appendChild(d);
+    });
+}
+
+// ── SUMMARY ───────────────────────────────────────────────────────────────────
+function renderSummary(){
+  const cats=[
+    {k:'infra',      label:'Infrastructure', emoji:'🏗', color:'#1d4ed8'},
+    {k:'tourism',    label:'Tourism',        emoji:'🎭', color:'#8a6a20'},
+    {k:'tech',       label:'Tech & AI',      emoji:'🤖', color:'#0f766e'},
+    {k:'energy',     label:'Energy',         emoji:'⚡', color:'#b45309'},
+    {k:'realestate', label:'Real Estate',    emoji:'🏝', color:'#16a34a'},
+  ];
+  const g=document.getElementById('sumgrid'); g.innerHTML='';
+  cats.forEach(c=>{
+    const ps=P.filter(p=>p.cat===c.k);
+    const tot=ps.reduce((s,p)=>s+p.n,0);
+    const avg=Math.round(ps.reduce((s,p)=>s+p.built,0)/ps.length);
+    const b=document.createElement('div'); b.className='sum-box';
+    b.innerHTML=`<div class="sum-c">${c.emoji} ${c.label}</div><div class="sum-v" style="color:${c.color}">$${Math.round(tot)}B+</div><div class="sum-s">${ps.length} projects · ${avg}% avg built</div><div class="sum-b"><div class="sum-bf" style="width:${avg}%;background:${c.color}"></div></div>`;
+    g.appendChild(b);
+  });
+
+  // Total
+  const tb=document.createElement('div'); tb.className='sum-box'; tb.style.cssText='grid-column:span 2;background:var(--gold-bg);border-color:#e0c870;';
+  tb.innerHTML=`<div class="sum-c">🇦🇪 TOTAL UAE COMMITTED</div><div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:900;color:var(--gold)">$748B+</div><div class="sum-s" style="font-size:11px">${P.length} mega-projects · 550,000+ jobs · 2025–2033</div>`;
+  g.appendChild(tb);
+
+  // Timeline
+  const tl=document.createElement('div'); tl.className='tl-box';
+  const yrs=[2025,2026,2027,2028,2029,2030,2033];
+  let h='<div class="sum-c">📅 Delivery Timeline</div>';
+  yrs.forEach(y=>{
+    const ps=P.filter(p=>p.yr===y); if(!ps.length)return;
+    h+=`<div class="tl-y">${y}</div>`+ps.map(p=>`<div class="tl-i"><span>${p.emoji} ${p.name}</span><span class="tl-a" style="color:${p.color}">${p.amount}</span></div>`).join('');
+  });
+  tl.innerHTML=h; g.appendChild(tl);
+  const external=document.getElementById('sumgridExternal');
+  if(external) external.innerHTML=g.innerHTML;
+}
+
+// ── TABS ──────────────────────────────────────────────────────────────────────
+function switchTab(tab){
+  document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('on'));
+  document.getElementById('tab-'+tab).classList.add('on');
+  if(tab==='map'){
+    closeDetail(); hideSheet('listSheet'); hideSheet('summarySheet');
+  } else if(tab==='list'){
+    closeDetail(); hideSheet('summarySheet');
+    renderList(); showSheet('listSheet');
+  } else {
+    closeDetail(); hideSheet('listSheet');
+    renderSummary(); showSheet('summarySheet');
+  }
+}
+
+// ── FILTERS ───────────────────────────────────────────────────────────────────
+function doFilter(cat,btn){
+  activeCat=cat;
+  document.querySelectorAll('.chips .chip').forEach(b=>{
+    if(!['y2026','y2027','y2028','y2029'].includes(b.id)) b.classList.remove('on');
+  });
+  btn.classList.add('on');
+  buildMarkers();
+  if(document.getElementById('listSheet').classList.contains('show')) renderList();
+}
+function doYear(yr,btn){
+  if(activeYr===yr){activeYr=null;btn.classList.remove('on');}
+  else{
+    ['y2026','y2027','y2028','y2029'].forEach(id=>{const e=document.getElementById(id);if(e)e.classList.remove('on');});
+    activeYr=yr; btn.classList.add('on');
+  }
+  buildMarkers();
+  if(document.getElementById('listSheet').classList.contains('show')) renderList();
+}
+
+// ── INIT ──────────────────────────────────────────────────────────────────────
+renderSummary();
+buildMarkers();
+</script>
+<script>
+/* ── Real email verification: Supabase Auth + Cloudflare Turnstile ──────────
+   SETUP (free, about 15 minutes):
+   1. Supabase (supabase.com): create a free project. Copy the Project URL
+      and anon key (Project Settings > API) into GATE_CONFIG below.
+   2. Supabase > Authentication > URL Configuration: set Site URL to
+      https://tanvip.github.io (and add it under Redirect URLs).
+   3. Custom SMTP — REQUIRED. Supabase's built-in sender only does 2 emails
+      per hour, to team members only. Authentication > Emails > SMTP
+      Settings: enable Custom SMTP with Gmail — host smtp.gmail.com, port
+      587, your Gmail address, and a Gmail App Password (create one at
+      myaccount.google.com/app-passwords; needs 2-Step Verification on).
+      Gmail allows 500 emails/day, so 300 signups/day fits. Then
+      Authentication > Rate Limits: raise the auth-email limit from 30/hour
+      to e.g. 100/hour.
+   4. Turnstile (dash.cloudflare.com > Turnstile > Add widget, Managed mode,
+      hostname tanvip.github.io): paste the Site key into GATE_CONFIG below,
+      and the Secret key into Supabase > Authentication > Bot and Abuse
+      Protection > Enable CAPTCHA protection > Cloudflare Turnstile.
+   5. Check the email template (Authentication > Email Templates > Magic
+      Link) includes the 6-digit code {{ .Token }}.
+   Until the keys are filled in, the form shows a setup message instead of
+   sending anything. The demo codes are gone: only a real code from the
+   visitor's own inbox opens the page. Verified emails live in Supabase
+   Auth > Users — that is the email list. */
+(function(){
+  var GATE_CONFIG = {
+    supabaseUrl: "https://YOUR_PROJECT_REF.supabase.co",
+    supabaseAnonKey: "YOUR_SUPABASE_ANON_KEY",
+    turnstileSiteKey: "YOUR_TURNSTILE_SITE_KEY"
+  };
+  var CONFIGURED = GATE_CONFIG.supabaseUrl.indexOf("YOUR_PROJECT_REF") === -1
+    && GATE_CONFIG.supabaseAnonKey.indexOf("YOUR_SUPABASE_ANON_KEY") === -1
+    && GATE_CONFIG.turnstileSiteKey.indexOf("YOUR_TURNSTILE_SITE_KEY") === -1;
+
+  var emailForm = document.getElementById('gateEmailForm'),
+      codeForm = document.getElementById('gateCodeForm'),
+      error = document.getElementById('gateError'),
+      info = document.getElementById('gateCodeInfo'),
+      emailInput = document.getElementById('gateEmail'),
+      codeInput = document.getElementById('gateCode'),
+      resendBtn = document.getElementById('gateResend');
+  var supabase = null, widgetId = null, turnstileToken = null,
+      currentEmail = "", wrongAttempts = 0, resendTimer = null;
+
+  function track(ev){ try{ if(typeof gtag==="function") gtag("event",ev); }catch(e){} }
+  function setError(msg){ error.textContent = msg || ""; }
+  function showInfo(html){ info.innerHTML = html; info.style.display = 'block'; }
+
+  function openGate(){
+    var g = document.getElementById('accessGate');
+    if(g) g.remove();
+    document.body.classList.remove('gated');
+    setTimeout(function(){ if(window.map) window.map.invalidateSize(); }, 150);
+  }
+
+  /* Returning visitor with a live Supabase session skips the gate. */
+  function checkSession(){
+    if(!CONFIGURED || !supabase) return;
+    supabase.auth.getSession().then(function(res){
+      if(res && res.data && res.data.session) openGate();
+    }).catch(function(){});
+  }
+
+  /* Turnstile: render the (usually invisible) widget; its token is sent to
+     Supabase, which verifies it with Cloudflare. Tokens are single-use and
+     expire after 5 minutes, so we reset the widget after each send. */
+  function renderTurnstile(){
+    if(!CONFIGURED || typeof turnstile === "undefined") return;
+    try{
+      widgetId = turnstile.render('#turnstile-widget', {
+        sitekey: GATE_CONFIG.turnstileSiteKey,
+        callback: function(t){ turnstileToken = t; },
+        'expired-callback': function(){ turnstileToken = null; },
+        'error-callback': function(){ turnstileToken = null; }
+      });
+    }catch(e){}
+  }
+  function resetTurnstile(){
+    turnstileToken = null;
+    try{ if(typeof turnstile !== "undefined") turnstile.reset(widgetId); }catch(e){}
+  }
+
+  function friendlyError(err){
+    var m = (err && (err.message || err.msg)) || "";
+    if(/429|rate limit|too many/i.test(m)) return "Too many requests — please wait a minute and try again.";
+    if(/captcha/i.test(m)) return "The security check didn't pass — please refresh the page and try again.";
+    if(/expired|invalid/i.test(m)) return "That code isn't right or has expired. Check the latest email and try again.";
+    if(/not.*author/i.test(m)) return "That email can't receive codes yet — please use a different address.";
+    return m || "Something went wrong — please try again.";
+  }
+
+  function startResendCooldown(){
+    var s = 60;
+    resendBtn.disabled = true; resendBtn.style.opacity = ".55";
+    resendBtn.textContent = "Resend code in " + s + "s";
+    clearInterval(resendTimer);
+    resendTimer = setInterval(function(){
+      s -= 1;
+      if(s <= 0){
+        clearInterval(resendTimer);
+        resendBtn.disabled = false; resendBtn.style.opacity = "1";
+        resendBtn.textContent = "Resend code";
+      } else {
+        resendBtn.textContent = "Resend code in " + s + "s";
+      }
+    }, 1000);
+  }
+
+  function sendCode(email){
+    if(!CONFIGURED){ setError("Email verification isn't set up yet — the site owner needs to add the Supabase and Turnstile keys."); return; }
+    if(!supabase){ setError("The verification service didn't load — check your connection and refresh the page."); return; }
+    if(!turnstileToken){ setError("Please wait a moment for the security check to finish, then try again."); return; }
+    setError("");
+    var btn = emailForm.querySelector('button[type="submit"]');
+    btn.disabled = true; btn.textContent = "Sending…";
+    supabase.auth.signInWithOtp({ email: email, options: { captchaToken: turnstileToken } })
+      .then(function(res){
+        btn.disabled = false; btn.textContent = "Send verification code";
+        if(res.error){ setError(friendlyError(res.error)); resetTurnstile(); return; }
+        currentEmail = email; wrongAttempts = 0;
+        track("gate_email_submitted");
+        codeForm.style.display = 'block';
+        showInfo("We sent a 6-digit code to <b>" + email.replace(/</g, "&lt;") + "</b>. It expires in 60 minutes — check spam if you don't see it.");
+        codeInput.focus();
+        startResendCooldown();
+        resetTurnstile();
+      })
+      .catch(function(err){
+        btn.disabled = false; btn.textContent = "Send verification code";
+        setError(friendlyError(err)); resetTurnstile();
+      });
+  }
+
+  emailForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = emailInput.value.trim();
+    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ setError('Please enter a valid email address.'); return; }
+    sendCode(email);
+  });
+
+  codeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var code = codeInput.value.trim();
+    if(!/^\d{6}$/.test(code)){ setError('Enter the 6-digit code from your email.'); return; }
+    if(!supabase){ setError("The verification service didn't load — check your connection and refresh the page."); return; }
+    var btn = codeForm.querySelector('button[type="submit"]');
+    btn.disabled = true; btn.textContent = "Verifying…";
+    supabase.auth.verifyOtp({ email: currentEmail, token: code, type: 'email' })
+      .then(function(res){
+        btn.disabled = false; btn.textContent = "Verify and continue";
+        if(res.error){
+          wrongAttempts += 1;
+          if(wrongAttempts >= 5){
+            setError("Too many wrong attempts — request a new code below.");
+            clearInterval(resendTimer);
+            resendBtn.disabled = false; resendBtn.style.opacity = "1";
+            resendBtn.textContent = "Send a new code";
+          } else {
+            setError(friendlyError(res.error) + " (" + (5 - wrongAttempts) + " tries left.)");
+          }
+          return;
+        }
+        track("gate_verified");
+        openGate();
+      })
+      .catch(function(err){
+        btn.disabled = false; btn.textContent = "Verify and continue";
+        setError(friendlyError(err));
+      });
+  });
+
+  resendBtn.addEventListener('click', function(){
+    if(!currentEmail) return;
+    codeInput.value = "";
+    sendCode(currentEmail);
+  });
+
+  /* Init */
+  if(CONFIGURED){
+    if(window.supabase && window.supabase.createClient){
+      supabase = window.supabase.createClient(GATE_CONFIG.supabaseUrl, GATE_CONFIG.supabaseAnonKey);
+      checkSession();
+    } else {
+      setError("The verification service didn't load — check your connection and refresh the page.");
+    }
+    if(typeof turnstile !== "undefined"){ renderTurnstile(); }
+    else {
+      /* Turnstile script is async; retry briefly until it arrives. */
+      var tries = 0, t = setInterval(function(){
+        tries += 1;
+        if(typeof turnstile !== "undefined"){ clearInterval(t); renderTurnstile(); }
+        else if(tries > 20){ clearInterval(t); }
+      }, 250);
+    }
+  } else {
+    setError("Email verification isn't set up yet — the site owner needs to add the Supabase and Turnstile keys.");
+  }
+})();
+</script>
+</body>
+</html>
