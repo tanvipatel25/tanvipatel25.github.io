@@ -1044,10 +1044,10 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
 .capital-summary-outside .tl-a{font-weight:700;white-space:nowrap}
 @media(max-width:560px){.capital-summary-outside{padding:13px;margin-top:14px}.capital-summary-outside .sum-g{grid-template-columns:1fr 1fr;gap:8px}.capital-summary-outside .sum-box{padding:11px}.capital-summary-outside .sum-v{font-size:20px}.capital-summary-outside .sum-s{font-size:11px}.capital-summary-outside .tl-box{grid-column:1/-1;padding:12px}}
 </style>
-<!-- Real email verification: Supabase Auth (free) sends the 6-digit code;
-     Cloudflare Turnstile (free) keeps bots out. Keys go in GATE_CONFIG at the
-     bottom of this file. -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<!-- Real email verification: a Cloudflare Worker proxy asks Supabase Auth to
+     send the 6-digit code; Cloudflare Turnstile (free) keeps bots out. The
+     Supabase key and Turnstile secret live only as Worker secrets — they
+     never appear in this file. Worker URL goes in GATE_CONFIG below. -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body class="gated">
@@ -1655,39 +1655,27 @@ renderSummary();
 buildMarkers();
 </script>
 <script>
-/* ── Real email verification: Supabase Auth + Cloudflare Turnstile ──────────
-   SETUP (free, about 15 minutes):
-   1. Supabase (supabase.com): create a free project. Copy the Project URL
-      and anon key (Project Settings > API) into GATE_CONFIG below.
-   2. Supabase > Authentication > URL Configuration: set Site URL to
-      https://tanvip.github.io (and add it under Redirect URLs).
-   3. Custom SMTP — REQUIRED. Supabase's built-in sender only does 2 emails
-      per hour, to team members only. Authentication > Emails > SMTP
-      Settings: enable Custom SMTP with Gmail — host smtp.gmail.com, port
-      587, your Gmail address, and a Gmail App Password (create one at
-      myaccount.google.com/app-passwords; needs 2-Step Verification on).
-      Gmail allows 500 emails/day, so 300 signups/day fits. Then
-      Authentication > Rate Limits: raise the auth-email limit from 30/hour
-      to e.g. 100/hour.
-   4. Turnstile (dash.cloudflare.com > Turnstile > Add widget, Managed mode,
-      hostname tanvip.github.io): paste the Site key into GATE_CONFIG below,
-      and the Secret key into Supabase > Authentication > Bot and Abuse
-      Protection > Enable CAPTCHA protection > Cloudflare Turnstile.
-   5. Check the email template (Authentication > Email Templates > Magic
-      Link) includes the 6-digit code {{ .Token }}.
-   Until the keys are filled in, the form shows a setup message instead of
-   sending anything. The demo codes are gone: only a real code from the
-   visitor's own inbox opens the page. Verified emails live in Supabase
-   Auth > Users — that is the email list. */
+/* ── Email verification via a Cloudflare Worker proxy ───────────────────────
+   The Supabase publishable key and the Turnstile secret NEVER appear in this
+   file. They live only as secrets on the Worker (Cloudflare dashboard →
+   Workers & Pages → dubai-guide-gate → Settings → Variables).
+   The Worker verifies the Turnstile token server-side, then asks Supabase to
+   send the code / check the code / check a stored session. The page only
+   ever talks to the Worker, and the Worker only accepts requests from
+   https://tanvipatel25.github.io.
+   Supabase dashboard: leave CAPTCHA protection OFF (the Worker verifies
+   Turnstile). Still set the Site URL (https://tanvipatel25.github.io),
+   custom SMTP (Gmail App Password), the auth-email rate limit, and the
+   {{ .Token }} code in the Magic Link email template. Verified emails live
+   in Supabase Auth > Users — that is the email list.
+   Paste the Worker URL into GATE_CONFIG below once it is deployed. */
 (function(){
   var GATE_CONFIG = {
-    supabaseUrl: "https://YOUR_PROJECT_REF.supabase.co",
-    supabaseAnonKey: "YOUR_SUPABASE_ANON_KEY",
-    turnstileSiteKey: "YOUR_TURNSTILE_SITE_KEY"
+    workerUrl: "https://dubai-property-guide.bigtechconsultingusa.workers.dev",
+    turnstileSiteKey: "0x4AAAAAAGk86uf8WOZOifkp"
   };
-  var CONFIGURED = GATE_CONFIG.supabaseUrl.indexOf("YOUR_PROJECT_REF") === -1
-    && GATE_CONFIG.supabaseAnonKey.indexOf("YOUR_SUPABASE_ANON_KEY") === -1
-    && GATE_CONFIG.turnstileSiteKey.indexOf("YOUR_TURNSTILE_SITE_KEY") === -1;
+  var CONFIGURED = GATE_CONFIG.workerUrl.indexOf("YOUR_WORKER_URL") === -1;
+  var SESSION_KEY = "dubaiGuideSession";
 
   var emailForm = document.getElementById('gateEmailForm'),
       codeForm = document.getElementById('gateCodeForm'),
@@ -1696,7 +1684,7 @@ buildMarkers();
       emailInput = document.getElementById('gateEmail'),
       codeInput = document.getElementById('gateCode'),
       resendBtn = document.getElementById('gateResend');
-  var supabase = null, widgetId = null, turnstileToken = null,
+  var widgetId = null, turnstileToken = null,
       currentEmail = "", wrongAttempts = 0, resendTimer = null;
 
   function track(ev){ try{ if(typeof gtag==="function") gtag("event",ev); }catch(e){} }
@@ -1710,19 +1698,50 @@ buildMarkers();
     setTimeout(function(){ if(window.map) window.map.invalidateSize(); }, 150);
   }
 
-  /* Returning visitor with a live Supabase session skips the gate. */
+  function loadSession(){
+    try{ return JSON.parse(localStorage.getItem(SESSION_KEY) || "null"); }catch(e){ return null; }
+  }
+  function saveSession(s){
+    try{ localStorage.setItem(SESSION_KEY, JSON.stringify(s)); }catch(e){}
+  }
+  function clearSession(){
+    try{ localStorage.removeItem(SESSION_KEY); }catch(e){}
+  }
+
+  function callWorker(payload){
+    return fetch(GATE_CONFIG.workerUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    }).then(function(res){
+      return res.json().catch(function(){
+        return { ok: false, error: "The verification service gave an unexpected response." };
+      });
+    }).catch(function(){
+      return { ok: false, error: "Could not reach the verification service — check your connection and try again." };
+    });
+  }
+
+  /* Returning visitor with a stored session: ask the Worker to check it. */
   function checkSession(){
-    if(!CONFIGURED || !supabase) return;
-    supabase.auth.getSession().then(function(res){
-      if(res && res.data && res.data.session) openGate();
-    }).catch(function(){});
+    if(!CONFIGURED) return;
+    var s = loadSession();
+    if(!s || !s.access_token) return;
+    callWorker({ action: "session", access_token: s.access_token, refresh_token: s.refresh_token || "" }).then(function(res){
+      if(res.ok){
+        if(res.access_token) saveSession({ access_token: res.access_token, refresh_token: res.refresh_token || s.refresh_token, email: s.email || "" });
+        openGate();
+      } else {
+        clearSession();
+      }
+    });
   }
 
   /* Turnstile: render the (usually invisible) widget; its token is sent to
-     Supabase, which verifies it with Cloudflare. Tokens are single-use and
+     the Worker, which verifies it with Cloudflare. Tokens are single-use and
      expire after 5 minutes, so we reset the widget after each send. */
   function renderTurnstile(){
-    if(!CONFIGURED || typeof turnstile === "undefined") return;
+    if(typeof turnstile === "undefined") return;
     try{
       widgetId = turnstile.render('#turnstile-widget', {
         sitekey: GATE_CONFIG.turnstileSiteKey,
@@ -1735,15 +1754,6 @@ buildMarkers();
   function resetTurnstile(){
     turnstileToken = null;
     try{ if(typeof turnstile !== "undefined") turnstile.reset(widgetId); }catch(e){}
-  }
-
-  function friendlyError(err){
-    var m = (err && (err.message || err.msg)) || "";
-    if(/429|rate limit|too many/i.test(m)) return "Too many requests — please wait a minute and try again.";
-    if(/captcha/i.test(m)) return "The security check didn't pass — please refresh the page and try again.";
-    if(/expired|invalid/i.test(m)) return "That code isn't right or has expired. Check the latest email and try again.";
-    if(/not.*author/i.test(m)) return "That email can't receive codes yet — please use a different address.";
-    return m || "Something went wrong — please try again.";
   }
 
   function startResendCooldown(){
@@ -1764,28 +1774,22 @@ buildMarkers();
   }
 
   function sendCode(email){
-    if(!CONFIGURED){ setError("Email verification isn't set up yet — the site owner needs to add the Supabase and Turnstile keys."); return; }
-    if(!supabase){ setError("The verification service didn't load — check your connection and refresh the page."); return; }
+    if(!CONFIGURED){ setError("Email verification isn't set up yet — the site owner needs to add the Worker URL."); return; }
     if(!turnstileToken){ setError("Please wait a moment for the security check to finish, then try again."); return; }
     setError("");
     var btn = emailForm.querySelector('button[type="submit"]');
     btn.disabled = true; btn.textContent = "Sending…";
-    supabase.auth.signInWithOtp({ email: email, options: { captchaToken: turnstileToken } })
-      .then(function(res){
-        btn.disabled = false; btn.textContent = "Send verification code";
-        if(res.error){ setError(friendlyError(res.error)); resetTurnstile(); return; }
-        currentEmail = email; wrongAttempts = 0;
-        track("gate_email_submitted");
-        codeForm.style.display = 'block';
-        showInfo("We sent a 6-digit code to <b>" + email.replace(/</g, "&lt;") + "</b>. It expires in 60 minutes — check spam if you don't see it.");
-        codeInput.focus();
-        startResendCooldown();
-        resetTurnstile();
-      })
-      .catch(function(err){
-        btn.disabled = false; btn.textContent = "Send verification code";
-        setError(friendlyError(err)); resetTurnstile();
-      });
+    callWorker({ action: "send", email: email, turnstileToken: turnstileToken }).then(function(res){
+      btn.disabled = false; btn.textContent = "Send verification code";
+      if(!res.ok){ setError(res.error || "Something went wrong — please try again."); resetTurnstile(); return; }
+      currentEmail = email; wrongAttempts = 0;
+      track("gate_email_submitted");
+      codeForm.style.display = 'block';
+      showInfo("We sent a 6-digit code to <b>" + email.replace(/</g, "&lt;") + "</b>. It expires in 60 minutes — check spam if you don't see it.");
+      codeInput.focus();
+      startResendCooldown();
+      resetTurnstile();
+    });
   }
 
   emailForm.addEventListener('submit', function(e){
@@ -1799,31 +1803,26 @@ buildMarkers();
     e.preventDefault();
     var code = codeInput.value.trim();
     if(!/^\d{6}$/.test(code)){ setError('Enter the 6-digit code from your email.'); return; }
-    if(!supabase){ setError("The verification service didn't load — check your connection and refresh the page."); return; }
     var btn = codeForm.querySelector('button[type="submit"]');
     btn.disabled = true; btn.textContent = "Verifying…";
-    supabase.auth.verifyOtp({ email: currentEmail, token: code, type: 'email' })
-      .then(function(res){
-        btn.disabled = false; btn.textContent = "Verify and continue";
-        if(res.error){
-          wrongAttempts += 1;
-          if(wrongAttempts >= 5){
-            setError("Too many wrong attempts — request a new code below.");
-            clearInterval(resendTimer);
-            resendBtn.disabled = false; resendBtn.style.opacity = "1";
-            resendBtn.textContent = "Send a new code";
-          } else {
-            setError(friendlyError(res.error) + " (" + (5 - wrongAttempts) + " tries left.)");
-          }
-          return;
+    callWorker({ action: "verify", email: currentEmail, code: code }).then(function(res){
+      btn.disabled = false; btn.textContent = "Verify and continue";
+      if(!res.ok){
+        wrongAttempts += 1;
+        if(wrongAttempts >= 5){
+          setError("Too many wrong attempts — request a new code below.");
+          clearInterval(resendTimer);
+          resendBtn.disabled = false; resendBtn.style.opacity = "1";
+          resendBtn.textContent = "Send a new code";
+        } else {
+          setError((res.error || "That code isn't right or has expired.") + " (" + (5 - wrongAttempts) + " tries left.)");
         }
-        track("gate_verified");
-        openGate();
-      })
-      .catch(function(err){
-        btn.disabled = false; btn.textContent = "Verify and continue";
-        setError(friendlyError(err));
-      });
+        return;
+      }
+      if(res.access_token) saveSession({ access_token: res.access_token, refresh_token: res.refresh_token || "", email: currentEmail });
+      track("gate_verified");
+      openGate();
+    });
   });
 
   resendBtn.addEventListener('click', function(){
@@ -1832,26 +1831,18 @@ buildMarkers();
     sendCode(currentEmail);
   });
 
-  /* Init */
-  if(CONFIGURED){
-    if(window.supabase && window.supabase.createClient){
-      supabase = window.supabase.createClient(GATE_CONFIG.supabaseUrl, GATE_CONFIG.supabaseAnonKey);
-      checkSession();
-    } else {
-      setError("The verification service didn't load — check your connection and refresh the page.");
-    }
-    if(typeof turnstile !== "undefined"){ renderTurnstile(); }
-    else {
-      /* Turnstile script is async; retry briefly until it arrives. */
-      var tries = 0, t = setInterval(function(){
-        tries += 1;
-        if(typeof turnstile !== "undefined"){ clearInterval(t); renderTurnstile(); }
-        else if(tries > 20){ clearInterval(t); }
-      }, 250);
-    }
-  } else {
-    setError("Email verification isn't set up yet — the site owner needs to add the Supabase and Turnstile keys.");
+  /* Init: render Turnstile (site key is set); check a stored session only
+     once the Worker URL is filled in. */
+  if(typeof turnstile !== "undefined"){ renderTurnstile(); }
+  else {
+    var tries = 0, t = setInterval(function(){
+      tries += 1;
+      if(typeof turnstile !== "undefined"){ clearInterval(t); renderTurnstile(); }
+      else if(tries > 20){ clearInterval(t); }
+    }, 250);
   }
+  if(CONFIGURED){ checkSession(); }
+  else { setError("Email verification isn't set up yet — the site owner needs to add the Worker URL."); }
 })();
 </script>
 </body>
