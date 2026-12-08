@@ -962,7 +962,19 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
 .five-year-table th:first-child,.five-year-table td:first-child{text-align:left;}
 .five-year-table td{font-size:15px;}
 .five-year-table strong{font-size:18px;color:#14885b;}
-@media(max-width:600px){.five-year-table th,.five-year-table td{padding:11px 9px;font-size:13px}}
+@media(max-width:600px){
+  .five-year-table-wrap{overflow-x:visible;}
+  .five-year-table{min-width:0;}
+  .five-year-table thead{display:none;}
+  .five-year-table,.five-year-table tbody,.five-year-table tr,.five-year-table td{display:block;width:100%;}
+  .five-year-table tr{border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+  .five-year-table td{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--border);text-align:right;white-space:normal;font-size:14px;}
+  .five-year-table td:last-child{border-bottom:0;}
+  .five-year-table td::before{content:attr(data-label);font-weight:700;color:var(--mute);text-align:left;}
+  .five-year-table td:first-child{display:block;font-weight:700;text-align:left;padding:12px 14px 6px;font-size:14px;}
+  .five-year-table td:first-child::before{display:none;}
+  .five-year-table strong{font-size:16px;}
+}
 /* CAPITAL MAP SUMMARY SNAPSHOT */
 .capital-summary-outside{margin:18px 0 10px;padding:20px;border:1px solid #cbded8;border-radius:16px;background:#f0faf7;color:#183b33;box-shadow:0 8px 24px rgba(19,72,57,.07);}
 .capital-summary-heading h3{margin:3px 0 5px;font-family:'Playfair Display',serif;font-size:22px;color:#173e34;}
@@ -1121,7 +1133,7 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
     <div class="small" style="margin-top:6px">Change in real-estate prices, end of 2020 to end of 2025 (five full years), %, nominal. Each market uses its own national index, so methods differ; sources in footer.</div>
   </div>
   <h3>Dubai, year by year</h3>
-  <div class="five-year-table-wrap"><table class="five-year-table"><thead><tr><th>Market / measure</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2020 to 2025</th></tr></thead><tbody><tr><td>Dubai, change in median resale price</td><td>+22%</td><td>+20%</td><td>+8%</td><td>+9%</td><td>+11%</td><td><strong>+92%</strong></td></tr></tbody></table></div>
+  <div class="five-year-table-wrap"><table class="five-year-table"><thead><tr><th>Market / measure</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2020 to 2025</th></tr></thead><tbody><tr><td>Dubai, change in median resale price</td><td data-label="2021">+22%</td><td data-label="2022">+20%</td><td data-label="2023">+8%</td><td data-label="2024">+9%</td><td data-label="2025">+11%</td><td data-label="2020 to 2025"><strong>+92%</strong></td></tr></tbody></table></div>
   <p><b>Keep this in perspective.</b> The last five years were the best five-year run in Dubai’s recorded history. Across every five-year window since 2012, Dubai apartment prices grew a median of about 4.9% a year; the best window, 2020 to 2025, delivered about 9.4% a year, and the weakest, 2015 to 2020, delivered about 0.1% a year (Park Properties’ analysis of DLD data). Planning on the 2020–2025 pace repeating is the optimistic case, not the base case.</p>
   <div class="note"><b>What this means for a new buyer.</b> A regional conflict that began on 28 February 2026 hit buyer confidence, and Dubai prices have corrected since: ValuStrat, an independent commercial valuer, put the cumulative drop at about 10% by June, and Dubai sales volumes fell sharply in Q2. By November 2026 the YallaValue resale index was 1.5% below a year earlier, the first annual fall after five years of gains. Some investors see a reset entry point; others will wait for evidence of a floor. Both are reasonable. Anyone telling you Dubai only goes up is selling something.</div>
   <div class="note"><b>How to read this.</b> These are nominal price changes, not total investment returns. They exclude rental income, transaction and ownership costs, financing and taxes. The annual breakdown shown is for Dubai; the other three markets are shown as five-year cumulative changes only. Index methods and coverage differ, so treat this as market context, not a forecast.</div>
