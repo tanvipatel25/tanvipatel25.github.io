@@ -1062,8 +1062,8 @@ position:relative;height:min(76vh,720px);min-height:540px;overflow:hidden;transf
      never appear in this file. Worker URL goes in GATE_CONFIG below. -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
-<body class="gated">
-<div id="accessGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+<body>
+<div id="accessGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle" style="display:none">
   <div class="gate-card">
     <div style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#087a76;font-weight:700;margin-bottom:10px">Private access</div>
     <h2 id="gateTitle">Access the property research</h2>
@@ -1682,6 +1682,10 @@ buildMarkers();
    in Supabase Auth > Users — that is the email list.
    Paste the Worker URL into GATE_CONFIG below once it is deployed. */
 (function(){
+  /* EMAIL GATE IS OFF for now. To bring it back: (1) set GATE_ENABLED to
+     true below, (2) re-add class="gated" to the <body> tag, and
+     (3) remove style="display:none" from the #accessGate div. */
+  var GATE_ENABLED = false;
   var GATE_CONFIG = {
     workerUrl: "https://dubai-property-guide.bigtechconsultingusa.workers.dev",
     turnstileSiteKey: "0x4AAAAAAGk86uf8WOZOifkp"
@@ -1709,6 +1713,10 @@ buildMarkers();
     document.body.classList.remove('gated');
     setTimeout(function(){ if(window.map) window.map.invalidateSize(); }, 150);
   }
+
+  /* Gate is off: reveal the content now and skip the whole verification
+     flow (no Turnstile, no session check, no form listeners). */
+  if(!GATE_ENABLED){ openGate(); return; }
 
   function loadSession(){
     try{ return JSON.parse(localStorage.getItem(SESSION_KEY) || "null"); }catch(e){ return null; }
