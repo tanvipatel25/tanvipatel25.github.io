@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
-<title>Tanvi Patel — Tech Partner</title>
+<title>Tanvi Patel: Tech Partner</title>
 <meta name="description" content="Tanvi Patel: 15 years inside TikTok, Uber, Dropbox, Yelp and Oracle. 0→1 product development, AI features shipped to production, fractional engineering leadership, and data, compliance and cloud-cost architecture. Remote, worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,6 +44,12 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,
 .nav-links a{text-decoration:none;font-size:.92rem;font-weight:500;padding:10px 12px;border-radius:999px;color:var(--muted)}
 .nav-links a:hover{color:var(--ink);background:var(--accent-soft)}
 .nav-links a.cta{background:var(--accent);color:var(--accent-ink);font-weight:600;padding:10px 18px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:999px;min-width:44px;min-height:44px;padding:10px 14px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer}
+.mobile-menu{display:none;border-top:1px solid var(--line);padding:10px 22px 16px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;text-decoration:none;font-size:1rem;font-weight:500;padding:12px 4px;color:var(--ink);border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:none}
+@media(max-width:640px){.menu-btn{display:inline-flex;align-items:center;gap:8px}}
 @media(max-width:640px){.nav-links a:not(.cta){display:none}}
 
 /* hero */
@@ -231,7 +237,16 @@ footer a:hover{color:var(--accent)}
       <a href="#how">How I work</a>
       <a href="#faq">FAQ</a>
       <a class="cta" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰ Menu</button>
     </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#engagements">Working together</a>
+    <a href="#experience">Experience</a>
+    <a href="#speaking">Speaking</a>
+    <a href="#how">How I work</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
   </div>
 </nav>
 
@@ -240,7 +255,7 @@ footer a:hover{color:var(--accent)}
     <div>
       <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Open to intro conversations · Remote, worldwide</span>
       <h1>Your potential tech partner with <em>Silicon Valley experience.</em></h1>
-      <p class="lede">I’m Tanvi Patel. For <strong>15 years</strong> I’ve built and led engineering inside product companies — not advising from the sidelines. I’m experienced at leading and implementing <strong>0→1 product development</strong>: technology that meets the business need, at the right time and in the right place. Now I partner with founders and leadership teams who need that experience in the room — to take a product from idea to launch, <strong>ship AI features to production</strong>, steady an engineering org, or untangle <strong>data, compliance and cloud cost</strong>.</p>
+      <p class="lede">I’m Tanvi Patel. For <strong>15 years</strong> I’ve built and led engineering inside product companies, not advising from the sidelines. I’m experienced at leading and implementing <strong>0→1 product development</strong>: technology that meets the business need, at the right time and in the right place. Now I partner with founders and leadership teams who need that experience in the room, to take a product from idea to launch, <strong>ship AI features to production</strong>, steady an engineering org, or untangle <strong>data, compliance and cloud cost</strong>.</p>
       <div class="btns">
         <a class="btn primary" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/tanvipatel25/" target="_blank" rel="noopener">Connect on LinkedIn</a>
@@ -261,7 +276,7 @@ footer a:hover{color:var(--accent)}
       </div>
       <hr>
       <p><strong>Most recent seat:</strong> Senior Engineering Manager at Dropbox.</p>
-      <p class="muted">Hands-on with the hard parts of AI in production — agents, runbooks, oncall, and the legacy code nobody has context on.</p>
+      <p class="muted">Hands-on with the hard parts of AI in production, agents, runbooks, oncall, and the legacy code nobody has context on.</p>
     </aside>
   </div>
 </header>
@@ -271,7 +286,7 @@ footer a:hover{color:var(--accent)}
     <div class="sec-head">
       <span class="mono">Experience</span>
       <h2>Built and led at <em>serious scale</em></h2>
-      <p>Fifteen years inside product companies — consumer, marketplace, SaaS and enterprise — including about five years in engineering management.</p>
+      <p>Fifteen years inside product companies, consumer, marketplace, SaaS and enterprise, including about five years in engineering management.</p>
     </div>
     <div class="proof" aria-label="Scale highlights">
       <div><b>2B+</b><span>users protected by TikTok trust and safety systems</span></div>
@@ -338,7 +353,7 @@ footer a:hover{color:var(--accent)}
     <div class="sec-head">
       <span class="mono">Working together</span>
       <h2>Examples of how we can <em>work together</em></h2>
-      <p>These aren’t fixed packages — they’re the situations I’m most often brought into. If yours rhymes with one of them, we’ll scope the work to the outcome you need. Pricing is agreed on the intro call, before anything starts.</p>
+      <p>These aren’t fixed packages, they’re the situations I’m most often brought into. If yours rhymes with one of them, we’ll scope the work to the outcome you need. Pricing is agreed on the intro call, before anything starts.</p>
     </div>
 
     <div class="engage">
@@ -346,11 +361,11 @@ footer a:hover{color:var(--accent)}
         <div class="num">01</div>
         <div>
           <h3>0→1: from idea to a product customers use</h3>
-          <p class="best"><b>The situation:</b> you have a funded idea, a new line of business, or a market you need to enter — and no product yet. You need someone who has taken products from a blank page to launch, not just managed what already exists.</p>
+          <p class="best"><b>The situation:</b> you have a funded idea, a new line of business, or a market you need to enter, and no product yet. You need someone who has taken products from a blank page to launch, not just managed what already exists.</p>
         </div>
         <ul>
           <li>Define the customer outcome and the number that proves it, before building</li>
-          <li>Scope the smallest first version that proves real value — and cut the rest</li>
+          <li>Scope the smallest first version that proves real value, and cut the rest</li>
           <li>Lead the build: architecture, hiring or contractors, delivery cadence</li>
           <li>Launch, measure, and iterate with your team until it stands on its own</li>
         </ul>
@@ -360,7 +375,7 @@ footer a:hover{color:var(--accent)}
         <div class="num">02</div>
         <div>
           <h3>An AI feature that’s stuck before launch</h3>
-          <p class="best"><b>The situation:</b> the prototype demos well, but it keeps stalling before production — or an AI roadmap item has no owner who has shipped one before.</p>
+          <p class="best"><b>The situation:</b> the prototype demos well, but it keeps stalling before production, or an AI roadmap item has no owner who has shipped one before.</p>
         </div>
         <ul>
           <li>Pick the one feature worth shipping first, and cut the rest</li>
@@ -374,7 +389,7 @@ footer a:hover{color:var(--accent)}
         <div class="num">03</div>
         <div>
           <h3>An engineering team without a leader</h3>
-          <p class="best"><b>The situation:</b> you’re between engineering leaders, or the founder is carrying the engineering org on top of everything else. I embed part-time — typically two days a week — and run it properly.</p>
+          <p class="best"><b>The situation:</b> you’re between engineering leaders, or the founder is carrying the engineering org on top of everything else. I embed part-time, typically two days a week, and run it properly.</p>
         </div>
         <ul>
           <li>Roadmap and delivery cadence the team actually trusts</li>
@@ -402,7 +417,7 @@ footer a:hover{color:var(--accent)}
         <div class="num">05</div>
         <div>
           <h3>Trust and safety that regulators and customers believe</h3>
-          <p class="best"><b>The situation:</b> user-generated content, younger users, or a new market has raised the stakes — and your safety systems need to hold up to scrutiny, not just good intentions. This is the work I led at TikTok, protecting 2B+ users.</p>
+          <p class="best"><b>The situation:</b> user-generated content, younger users, or a new market has raised the stakes, and your safety systems need to hold up to scrutiny, not just good intentions. This is the work I led at TikTok, protecting 2B+ users.</p>
         </div>
         <ul>
           <li>Detection and enforcement systems designed for your actual risk profile</li>
@@ -421,7 +436,7 @@ footer a:hover{color:var(--accent)}
         <button type="button" class="chip" data-eng="eng-ai" data-label="an AI feature that needs to reach production">An AI feature stuck before launch</button>
         <button type="button" class="chip" data-eng="eng-fractional" data-label="fractional engineering leadership for our team">An engineering org that needs a leader</button>
         <button type="button" class="chip" data-eng="eng-arch" data-label="our data, compliance and cloud-cost architecture">Data, compliance or cloud cost</button>
-        <button type="button" class="chip" data-eng="" data-label="something else — happy to explain on a call">Something else</button>
+        <button type="button" class="chip" data-eng="" data-label="something else, happy to explain on a call">Something else</button>
       </div>
       <div class="picker-out" id="pickerOut" aria-live="polite">
         <p id="pickerText"></p>
@@ -439,14 +454,14 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <div class="sec-head">
       <span class="mono">Point of view</span>
-      <h2>Where AI helps — and where it <em>structurally cannot</em></h2>
+      <h2>Where AI helps, and where it <em>structurally cannot</em></h2>
       <p>Most AI disappointment isn’t a model problem. It’s an operations problem wearing a model costume. Two patterns I see again and again:</p>
     </div>
     <div class="pov">
       <article>
         <span class="mono">Pattern one</span>
         <h3>The AI-runbook paradox</h3>
-        <p>When AI writes the code, AI writes the runbook, and an AI agent responds to the page — <b>who actually understands the system?</b> Automation without a human who holds context is fragility with good branding. I help teams keep a person in the loop where it matters.</p>
+        <p>When AI writes the code, AI writes the runbook, and an AI agent responds to the page, <b>who actually understands the system?</b> Automation without a human who holds context is fragility with good branding. I help teams keep a person in the loop where it matters.</p>
       </article>
       <article>
         <span class="mono">Pattern two</span>
@@ -463,13 +478,13 @@ footer a:hover{color:var(--accent)}
     <div class="sec-head">
       <span class="mono">Speaking</span>
       <h2>On stage, <em>across three continents</em></h2>
-      <p>I talk about technical things, women’s empowerment, and what I’ve learned building software — from legacy-code migrations to mentoring the next generation of women in tech. Conference and meetup stages in Australia, Russia and across the United States.</p>
+      <p>I talk about technical things, women’s empowerment, and what I’ve learned building software, from legacy-code migrations to mentoring the next generation of women in tech. Conference and meetup stages in Australia, Russia and across the United States.</p>
     </div>
     <div class="talks">
       <article class="talk">
         <div class="when">2022–2024<br>Seattle</div>
         <div>
-          <h3>ELC — Seattle Chapter Lead</h3>
+          <h3>ELC, Seattle Chapter Lead</h3>
           <p>Chapter lead for the Seattle chapter of ELC from 2022 to 2024, a community leadership role alongside my engineering leadership work.</p>
         </div>
       </article>
@@ -491,14 +506,14 @@ footer a:hover{color:var(--accent)}
         <div class="when">2018<br>Twitter HQ</div>
         <div>
           <h3>Women Who Code CONNECT</h3>
-          <p><span class="topic">“How to Survive Legacy Code Jungle”</span> — a technical talk drawn from a Yelp case study.</p>
+          <p><span class="topic">“How to Survive Legacy Code Jungle”</span>, a technical talk drawn from a Yelp case study.</p>
         </div>
       </article>
       <article class="talk">
         <div class="when">2018<br>Midwest US</div>
         <div>
           <h3>Midwest JS</h3>
-          <p><span class="topic">“Hello Real World of Legacy Code: Story of Yelp’s Migration to React”</span> — introducing modern code into a legacy codebase.</p>
+          <p><span class="topic">“Hello Real World of Legacy Code: Story of Yelp’s Migration to React”</span>, introducing modern code into a legacy codebase.</p>
         </div>
       </article>
       <article class="talk">
@@ -591,23 +606,23 @@ footer a:hover{color:var(--accent)}
     </div>
     <details>
       <summary>Where are you based, and does location matter?</summary>
-      <p>No. I work remotely with teams worldwide and have led across continents and cultures throughout my career. What matters is overlapping hours for the moments that need a live conversation — we’ll agree those up front.</p>
+      <p>No. I work remotely with teams worldwide and have led across continents and cultures throughout my career. What matters is overlapping hours for the moments that need a live conversation, we’ll agree those up front.</p>
     </details>
     <details>
       <summary>What does it cost?</summary>
-      <p>Pricing is scoped to the work and the outcome, and we settle it on the intro call before anything starts. I don’t publish a rate card because the examples above are genuinely different commitments — but there are no surprises after we agree.</p>
+      <p>Pricing is scoped to the work and the outcome, and we settle it on the intro call before anything starts. I don’t publish a rate card because the examples above are genuinely different commitments, but there are no surprises after we agree.</p>
     </details>
     <details>
       <summary>Are you hands-on, or purely advisory?</summary>
-      <p>Hands-on. Fifteen years inside product companies means I review the architecture, sit in the incident review, and read the eval results — not just the summary deck. Advisory-only is how AI features stall.</p>
+      <p>Hands-on. Fifteen years inside product companies means I review the architecture, sit in the incident review, and read the eval results, not just the summary deck. Advisory-only is how AI features stall.</p>
     </details>
     <details>
       <summary>How quickly can we start?</summary>
-      <p>Intro conversations are open now. Start dates depend on the work — a scoped architecture review can begin sooner than a two-day-a-week leadership seat. Ask on the call and I’ll give you a straight answer.</p>
+      <p>Intro conversations are open now. Start dates depend on the work, a scoped architecture review can begin sooner than a two-day-a-week leadership seat. Ask on the call and I’ll give you a straight answer.</p>
     </details>
     <details>
       <summary>What size of company is this for?</summary>
-      <p>Startups, scale-ups and mid-size companies with a real product and a team to strengthen. If you’re pre-team, the honest answer is usually that you need a founding engineer first — I’ll tell you that on the call rather than sell you the wrong thing.</p>
+      <p>Startups, scale-ups and mid-size companies with a real product and a team to strengthen. If you’re pre-team, the honest answer is usually that you need a founding engineer first, I’ll tell you that on the call rather than sell you the wrong thing.</p>
     </details>
   </div>
 </section>
@@ -619,7 +634,7 @@ footer a:hover{color:var(--accent)}
     <div class="btns">
       <a class="btn primary" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/tanvipatel25/" target="_blank" rel="noopener">Connect on LinkedIn</a>
-      <a class="btn ghost" href="mailto:bigtechconsultingusa@gmail.com?subject=Intro%20conversation%20—%20Tanvi%20Patel">Email Tanvi</a>
+      <a class="btn ghost" href="mailto:bigtechconsultingusa@gmail.com?subject=Intro%20conversation%20-%20Tanvi%20Patel">Email Tanvi</a>
     </div>
   </div>
 </div>
@@ -653,10 +668,10 @@ footer a:hover{color:var(--accent)}
         if(el){el.classList.add('highlight');}
         text.textContent='That sounds like example 0'+(Object.keys(names).indexOf(id)+1)+' above: '+names[id]+'. Here is an intro you can send as-is:';
       }else{
-        text.textContent='No problem — not everything fits a shape. Here is an intro you can send as-is:';
+        text.textContent='No problem, not everything fits a shape. Here is an intro you can send as-is:';
       }
       message='Hi Tanvi,\n\nI found your portfolio page and would like an intro conversation about '+label+'. We are [company, stage, team size]. The outcome we need is [one sentence]. A few times that work for us: [times + timezone].\n\nWould love to keep in touch even if the timing isn\'t right.\n\nCheers,\n[Your name]\nLinkedIn: [your LinkedIn profile]';
-      mailBtn.href='mailto:bigtechconsultingusa@gmail.com?subject='+encodeURIComponent('Intro conversation — Tanvi Patel')+'&body='+encodeURIComponent(message);
+      mailBtn.href='mailto:bigtechconsultingusa@gmail.com?subject='+encodeURIComponent('Intro conversation, Tanvi Patel')+'&body='+encodeURIComponent(message);
       copyBtn.textContent='Copy intro message';
       out.classList.add('show');
     });
@@ -671,7 +686,7 @@ footer a:hover{color:var(--accent)}
       var ta=document.createElement('textarea');
       ta.value=message;ta.style.position='fixed';ta.style.opacity='0';
       document.body.appendChild(ta);ta.select();
-      try{document.execCommand('copy');done();}catch(e){copyBtn.textContent='Copy failed — use email';}
+      try{document.execCommand('copy');done();}catch(e){copyBtn.textContent='Copy failed, use email';}
       document.body.removeChild(ta);
     }
   });
@@ -685,6 +700,20 @@ document.addEventListener('click', function(e){
   else if (href.indexOf('mailto:') === 0) gtag('event','email_click',{link_url:href});
   else if (href.indexOf('linkedin.com') !== -1) gtag('event','linkedin_click',{link_url:href});
 });
+</script>
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'), menu=document.getElementById('mobileMenu');
+  if(!btn||!menu) return;
+  btn.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.closest('a')){menu.classList.remove('open');btn.setAttribute('aria-expanded','false');}
+  });
+})();
 </script>
 </body>
 </html>
