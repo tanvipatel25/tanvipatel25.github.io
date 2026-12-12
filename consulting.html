@@ -210,6 +210,14 @@ footer a{color:var(--muted);padding:6px 0;display:inline-block}
 footer a:hover{color:var(--accent)}
 :focus-visible{outline:3px solid var(--warm);outline-offset:2px;border-radius:6px}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF94WDYLFG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF94WDYLFG');
+</script>
 </head>
 <body>
 
@@ -222,7 +230,7 @@ footer a:hover{color:var(--accent)}
       <a href="#speaking">Speaking</a>
       <a href="#how">How I work</a>
       <a href="#faq">FAQ</a>
-      <a class="cta" href="https://calendar.app.google/prjRuZ3CbP52S3Qm9" target="_blank" rel="noopener">Book an intro call</a>
+      <a class="cta" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
     </div>
   </div>
 </nav>
@@ -234,7 +242,7 @@ footer a:hover{color:var(--accent)}
       <h1>Your potential tech partner with <em>Silicon Valley experience.</em></h1>
       <p class="lede">I’m Tanvi Patel. For <strong>15 years</strong> I’ve built and led engineering inside product companies — not advising from the sidelines. I’m experienced at leading and implementing <strong>0→1 product development</strong>: technology that meets the business need, at the right time and in the right place. Now I partner with founders and leadership teams who need that experience in the room — to take a product from idea to launch, <strong>ship AI features to production</strong>, steady an engineering org, or untangle <strong>data, compliance and cloud cost</strong>.</p>
       <div class="btns">
-        <a class="btn primary" href="https://calendar.app.google/prjRuZ3CbP52S3Qm9" target="_blank" rel="noopener">Book an intro call</a>
+        <a class="btn primary" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
         <a class="btn ghost" href="https://www.linkedin.com/in/tanvipatel25/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       </div>
       <p class="hero-note">Location is not a constraint. I’ve led teams across continents and cultures, and I work where your team works.</p>
@@ -418,7 +426,7 @@ footer a:hover{color:var(--accent)}
       <div class="picker-out" id="pickerOut" aria-live="polite">
         <p id="pickerText"></p>
         <div class="row">
-          <a class="copy-btn" href="https://calendar.app.google/prjRuZ3CbP52S3Qm9" target="_blank" rel="noopener">Book an intro call</a>
+          <a class="copy-btn" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
           <button type="button" class="copy-btn" id="copyBtn">Copy intro message</button>
           <a class="mail-btn" id="mailBtn" href="mailto:bigtechconsultingusa@gmail.com">Email it instead</a>
         </div>
@@ -609,7 +617,7 @@ footer a:hover{color:var(--accent)}
     <h2>Let’s talk about what’s <em>blocking you</em></h2>
     <p>One conversation. Bring the AI feature that won’t ship, the org that needs a leader, or the cloud bill nobody can explain.</p>
     <div class="btns">
-      <a class="btn primary" href="https://calendar.app.google/prjRuZ3CbP52S3Qm9" target="_blank" rel="noopener">Book an intro call</a>
+      <a class="btn primary" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/tanvipatel25/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       <a class="btn ghost" href="mailto:bigtechconsultingusa@gmail.com?subject=Intro%20conversation%20—%20Tanvi%20Patel">Email Tanvi</a>
     </div>
@@ -647,7 +655,7 @@ footer a:hover{color:var(--accent)}
       }else{
         text.textContent='No problem — not everything fits a shape. Here is an intro you can send as-is:';
       }
-      message='Hi Tanvi — I found your portfolio page and would like an intro conversation about '+label+'. We are [company, stage, team size]. The outcome we need is [one sentence]. A few times that work for us: [times + timezone]. Thanks!';
+      message='Hi Tanvi,\n\nI found your portfolio page and would like an intro conversation about '+label+'. We are [company, stage, team size]. The outcome we need is [one sentence]. A few times that work for us: [times + timezone].\n\nWould love to keep in touch even if the timing isn\'t right.\n\nCheers,\n[Your name]\nLinkedIn: [your LinkedIn profile]';
       mailBtn.href='mailto:bigtechconsultingusa@gmail.com?subject='+encodeURIComponent('Intro conversation — Tanvi Patel')+'&body='+encodeURIComponent(message);
       copyBtn.textContent='Copy intro message';
       out.classList.add('show');
@@ -668,6 +676,15 @@ footer a:hover{color:var(--accent)}
     }
   });
 })();
+</script>
+<script>
+document.addEventListener('click', function(e){
+  var a = e.target.closest('a'); if(!a || typeof gtag !== 'function') return;
+  var href = a.getAttribute('href') || '';
+  if (href.indexOf('calendar.app.google') !== -1) gtag('event','book_intro_click',{link_url:href});
+  else if (href.indexOf('mailto:') === 0) gtag('event','email_click',{link_url:href});
+  else if (href.indexOf('linkedin.com') !== -1) gtag('event','linkedin_click',{link_url:href});
+});
 </script>
 </body>
 </html>
