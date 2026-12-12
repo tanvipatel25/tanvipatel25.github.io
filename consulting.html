@@ -49,8 +49,21 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,
 .mobile-menu.open{display:block}
 .mobile-menu a{display:block;text-decoration:none;font-size:1rem;font-weight:500;padding:12px 4px;color:var(--ink);border-bottom:1px solid var(--line)}
 .mobile-menu a:last-child{border-bottom:none}
-@media(max-width:640px){.menu-btn{display:inline-flex;align-items:center;gap:8px}}
-@media(max-width:640px){.nav-links a:not(.cta){display:none}}
+@media(max-width:640px){
+  .nav-in{min-height:64px;gap:10px}
+  .nav-links{display:contents}
+  .nav-links a:not(.cta){display:none}
+  .nav-links a.cta{order:2;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 14px;font-size:.88rem;white-space:nowrap}
+  .menu-btn{order:3;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:8px 11px;font-size:.9rem;white-space:nowrap}
+  .brand{font-size:1.18rem}
+  .mobile-menu{padding:8px 22px 14px}
+  .mobile-menu a{padding:13px 4px}
+}
+@media(max-width:360px){
+  .nav-in{gap:7px}
+  .nav-links a.cta{padding:8px 10px;font-size:.82rem}
+  .menu-btn{min-width:42px;padding:8px}
+}
 
 /* hero */
 .hero{padding:72px 0 56px;position:relative;overflow:hidden}
@@ -236,8 +249,8 @@ footer a:hover{color:var(--accent)}
       <a href="#speaking">Speaking</a>
       <a href="#how">How I work</a>
       <a href="#faq">FAQ</a>
-      <a class="cta" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">☰ Menu</button>
+      <a class="cta" href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book a call</a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span aria-hidden="true">☰</span><span>Menu</span></button>
     </div>
   </div>
   <div class="mobile-menu" id="mobileMenu">
@@ -246,7 +259,7 @@ footer a:hover{color:var(--accent)}
     <a href="#speaking">Speaking</a>
     <a href="#how">How I work</a>
     <a href="#faq">FAQ</a>
-    <a href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book an intro call</a>
+    <a href="https://calendar.app.google/cg18WqFqDuq9gbTk8" target="_blank" rel="noopener">Book a call</a>
   </div>
 </nav>
 
